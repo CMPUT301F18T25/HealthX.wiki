@@ -1,3 +1,5 @@
+USE CASES
+
 Use Case Name: SignUp <br/>
 Participating actor: patient/care provider <br/>
 Goal: sign up<br/>
