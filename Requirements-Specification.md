@@ -28,36 +28,81 @@ Trigger:  click submit <br/>
 PreCondition: click the add record button <br/>
 PostCondition: record added, go back to updated problem <br/>
 
-Use Case Name: AddPhotoForRecord <br/>
+Use Case 5
+Name: AddPhotoForRecord <br/>
 Participating Actor: patient <br/>
 Goal: add a photo for a record<br/>
 Trigger: click the addPhoto button <br/>
 PreCondition: get the access for using camera and gallery <br/>
 PostCondition: open the camera, allow user to take a photo, and save the photo <br/>
+Basic Flow:<br/>
+User press the button for taking photo<br/>
+The application gets the permission of user’s camera and gallery<br/>
+User open the camera and take a photo<br/>
+System save the photo to the current record<br/>
+Exceptions:<br/>
+2. Permission denied <br/>
+2.1 goes to 2<br/>
+3. Photo size too large <br/>
+3.1 goes to 3<br/>
 
 
-Use Case Name: DeleteRecordInProblemList <br />
+Use Case 6
+Name: DeleteRecordInProblemList <br />
 Participating Actor: patient <br /> 
 Goal: Deletes a new record in the existing problem <br /> 
 Trigger: Swipe right on record (to delete) <br />
 PreCondition: there exists a record such that it can be edited and the user swipes right <br />
 PostCondition: the problem list is updated with <br />
+Basic Flow:<br/>
+User select the delete option for an existing record<br/>
+The application prompts the user whether he really wants to delete it or not<br/>
+User confirms to delete<br/>
+The application updates the database<br/>
+The application shows the updated list of records<br/>
+Exceptions:<br/>
+	???<br/>
 
-Use Case Name: EditRecordInProblemList <br />
+Use Case 7
+Name: EditRecordInProblemList <br />
 Participating Actor:  patient <br />
 Goal: edit an existing record to a existing problem <br />
 Trigger: swipe left on record (to edit) <br />
 PreCondition: there exists a record such that it can be edited and user swipes left<br />
 PostCondition: edited record is in the problem list <br /> 
+Basic Flow:<br/>
+User select the edit option for an existing record<br/>
+The application shows the user interface for EditRecord<br/>
+User makes change to title/comment/date/geo-location/body location/photo<br/>
+// if he wants to change the geo-location/photo, the application goes to the map/camera activity
+User presses the save button<br/>
+The application updates the database<br/>
+The application shows the updated record<br/>
+	Exceptions:<br/>
+	3.1 TextTooLong<br/>
+		3.1.1 the application shows the toast message indicating the new title or comment is too long<br/>
+	3.2 PhotoSizeTooLarge<br/>
+		3.2.1 the application shows the toast message indicating the new photo is invalid<br/>
 
-
-Use Case Name: EditUserProfile <br />
+Use Case 8
+Name: EditUserProfile <br />
 Participating Actor:  patient <br/>
 Goal: update user contact information <br/>
 Trigger: click edit profile button <br />
 PreCondition: user is logged in <br />
 PostCondition: user data updated and saved <br />
-
+Basic Flow:
+User clicks the edit button in his profile<br/>
+The app goes to the sign up UI filled with current user info<br/>
+// Do we allow changes on user id?<br/>
+User makes changes to his profile<br/>
+User clicks the save button<br/>
+The app updates the database <br/>
+The app shows the updated user profile<br/>
+	Exceptions:<br/>
+		3. TextInvalid<br/>
+			3.1 user id exists, Name/Email/PhoneNumber contains inappropriate characters<br/>
+			3.1.1 the app shows the toast message indicating which component is invalid<br/>
 
 
 Use Case Name: ViewRecordPhotos <br/>
