@@ -298,6 +298,86 @@ Trigger:<br/>
 PreCondition:<br/>
 PostCondition:<br/>
 
+Use Case 15 <br/>
+Name: careProviderNavigateAPatientProblem<br />
+Participating Actor: Care Provider <br /> 
+Goal: see all the problems for a patient<br />
+Trigger: care provider logged in, click on a specific patient<br />
+PreCondition: care provider has a patient<br />
+PostCondition: go to the problem history for a patient<br />
+Basic Flow: <br/>
+The System displays a search field and a listview of all the patients that are registered  to the user.<br/>
+The user either searches the patient by name  or selects from the list<br/>
+The system displays all the problems history of the selected patient<br/>
+Exceptions:<br/>
+	2. The User searches a name that is not registered in the database. <br/>
+	2.1. The System displays a “no results found” message. <br/>
+
+
+Use Case 16 <br/>
+Name: careProviderAddPatients <br />
+Participating Actor: care provider <br />
+Goal: Add Patients to a care provider <br /> 
+Trigger: care provider logged in, click on add patient button<br />
+PreCondition: care provider viewing list of their patients <br />
+PostCondition: patient added to care provider’s patients <br />
+
+Basic Flow: <br/>
+The user clicks on the add button <br/>
+The System opens new page and displays text fields for the user to fill <br/>
+The User fill the mandatory text fields with patient information and clicks the save icon.<br />
+The system registers the patient to the database and add the patient to the care provider's list of patients.<br />
+The system returns back to the previous page <br />
+Exceptions:<br/>
+	3. The User doesn’t enter the mandatory information or the patient is already registered. <br/>
+	3.1 The system displays a message to enter the information and highlights the text field. <br/>
+	3.2 The system displays a message stating the patients is already registered. <br/>
+	
+
+Use Case 17
+Name: careProviderAddComments <br/>
+Participating Actor: care provider <br/>
+Goal: Add comment to patients problems <br/>
+Trigger: add comment button <br/>
+PreCondition: Care provider selects patient problem <br/>
+PostCondition: Care provider comments on the problem <br/>
+
+Basic Flow: <br/>
+1. The System displays a search field and a listview of all the patients that are registered  to the user.<br/>
+2. The user either searches the patient by name  or selects from the list<br/>
+3. The system displays all the problems history of the selected patient<br/>
+4. The user selects the problem.<br/>
+6. The user clicks the add record button to add a new record to the selected problem<br/>
+7. The system displays a new page with text fields for the user to enter the comment.<br/>
+8. The user enters a new comment and clicks the save icon. <br/>
+9. The system updates the database with the new record and timestamp and returns to the previous page. <br/>
+Exceptions:<br/>
+	2. The User searches a name that is not registered in the database. <br/>
+	2.1. The System displays a “no results found” message. <br/>
+	7. The user submits an empty Title field.<br/>
+	7.1 The system displays a message to enter the information and highlights the required text field.<br/>
+
+
+Use Case 18 <br/>
+Name: getContactInfoByUsername <br /> 
+Participating Actor: Patient or Care Provider<br/>
+Goal: Display contact information for a specific username<br/>
+Trigger: User clicks a username <br/>
+PreCondition: There’s a username to be clicked on <br/>
+PostCondition: Contact information for that username is displayed <br/>
+Basic Flow: <br/>
+The user clicks on the info option from the main menu.<br/>
+The system displays a new page with a search field <br/>
+The user enters the user name. <br/>
+The System displays the profile under the user name with the name of the user. <br/>
+The user selects the profile. <br/>
+The system retrieves the info from the database and  displays the contact info associated with the profile on a new page. <br/>
+Exceptions:<br/>
+	3. The user enters an invalid username <br/>
+	3.1 The system displays a “no results found” message. <br/>
+	4.  If the user is a patient, the user must have access to the contact info of only the care providers registered in the same clinic as the user. If the user is a care provider, the user must have access to the contact info of only the patients registered under the user. <br/>
+
+
 Use Case Name: setNotificationFrequency <br/>
 Participating Actor: patient<br/>
 Goal: in case he forgets about taking photo, set a reminder<br/>
