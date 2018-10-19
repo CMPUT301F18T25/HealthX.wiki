@@ -1,32 +1,64 @@
 USE CASES
 
-Use Case Name: SignUp <br/>
-Participating actor: patient/care provider <br/>
-Goal: sign up<br/>
-Trigger: open the app and select sign up<br/>
-PreCondition: id, email, phone_number, type <br/>
-PostCondition: signed up <br/>
+Use Case 1 <br/>
+Name: signUp <br/>
+Participating actor: Patient or Care Provider <br/>
+Goal: Create an account for the user <br/>
+Trigger: User selects sign up button <br/>
+PreCondition: User inputs valid user id, email, phone_number, and type of user (Patient or Care Provider) and clicks create account button <br/>
+PostCondition: On success, account is created for user <br/>
+Basic flow: <br/>
+1. System displays text fields for user id, email, and phone number input from the user as well as a button to indicate the type of user account they are creating <br/>
+2. User enters information and selects create account button <br/>
+3. System creates user account and returns to login page <br/>
+Exceptions: <br/>
+3. If User enters an existing user id, email, and/or phone number or the information is in an invalid format such as no @ symbol in email, user id is less than 8 characters <br/>
+3.1. System displays a specific error <br/>
+3.2. System returns to step 1 <br/>
 
-Use Case Name: LogIn <br/>
-Participating actor:  patient/care provider <br/>
-Goal: log in to see the info <br/>
-Trigger: open the app and select login <br/>
-PreCondition: got an account already and input correct info <br/>
-PostCondition: logged in and show the associated info <br/>
 
-Use Case Name: AddProblem <br/>
-Participating actor: patient <br/>
-Goal: add a new problem<br/>
-Trigger: click submit<br/>
-PreCondition: click the add problem button <br/>
-PostCondition: problem added, go to problem page view <br/>
+Use Case 2 <br/>
+Name: login <br/>
+Participating actor:  Patient or Care Provider <br/>
+Goal: To log into the app with specified account <br/>
+Trigger: User selects login button <br/>
+PreCondition: User inputs account information associated with an existing account <br/>
+PostCondition: On success, user is logged into the app with the account information they entered <br/>
+Basic flow: <br/>
+1. System displays login page with text fields for login information <br/>
+2. User inputs login information into text fields and selects login <br/>
+3. System validates information and displays the main page of the user account <br/>
+Exceptions: <br/>
+3. If system finds no existing account with inputted information <br/>
+3.1. System displays an error <br/>
+3.2. System returns to step 1 <br/>
 
-Use Case Name: AddRecordForProblem <br/>
-Participating Actor: patient<br/>
-Goal: add a new record to an existing problem<br/>
-Trigger:  click submit <br/>
-PreCondition: click the add record button <br/>
-PostCondition: record added, go back to updated problem <br/>
+Use Case 3 <br/>
+Name: addProblem <br/>
+Participating actor: Patient <br/>
+Goal: Create a new problem entry <br/>
+Trigger: User clicks add problem button <br/>
+PreCondition: User enters title, date, and description of the problem and clicks create problem button <br/>
+PostCondition: On success, go to problem page view with user’s added entry <br/>
+Basic flow: <br/>
+1. System displays text fields for problem title, date, and description <br/>
+2. User inputs problem information into text fields and selects create problem <br/>
+3. System returns user to problem page view and shows created problem in the list <br/>
+Exceptions: <br/>
+3. If User leaves title blank <br/>
+3.1. System returns to step 1 <br/>
+
+Use Case 4 <br/>
+Name: addRecord <br/>
+Participating Actor: Patient<br/>
+Goal: Create a new record for an existing problem<br/>
+Trigger: User clicks add record button <br/>
+PreCondition: User enters selective information and clicks create record button <br/>
+PostCondition: On success, go to record page view with user’s added entry <br/>
+Basic flow: <br/>
+1. System displays text fields for record title, comment as well as input fields for photos, geolocation, and body location <br/>
+2. User inputs record information into text fields and adds photos, geolocation, and body location if wanted and selects create record <br/>
+3. System returns user to record page view and shows created record in the list <br/>
 
 Use Case 5
 Name: AddPhotoForRecord <br/>
