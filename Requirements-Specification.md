@@ -187,6 +187,39 @@ Exceptions: <br/>
 	3. No record matches the keyword <br/>
 	3.1. User rerouted back to the search screen to search again <br/>
 
+Use Case 12
+Name: searchByGeolocation <br/>
+Participating Actor: Patient <br />
+Goal: User finds entries containing specified keywords and near the specified geolocation <br/>
+Trigger: User inputs geolocation and keywords into search bars <br/>
+PreCondition: User knows what keywords they want to search for and search is specified to Geolocation <br/> 
+PostCondition: On success, list of problems and records containing user’s inputted keywords and near the specified geolocation are displayed as entries in a list <br/>
+Basic Flow: <br/>
+1. System displays a text field for user to input keywords <br/>
+2. User specifies type of search as geolocation, enters keywords and clicks search icon or Enter <br/>
+3. Systems displays the results of the keyword search as a list with entries near the specified geolocation<br/>
+Exceptions: <br/>
+	3. No record matches the keyword and/or no entry near the geolocation with those keywords found <br/>
+	3.1. User rerouted back to the search screen to search again <br/>
+
+
+
+Use Case 13
+Name: searchByBodyLocation <br />
+Participating Actor: Patient <br />
+Goal: User finds entries containing specified keywords and near the specified body part location <br/>
+Trigger: User inputs body part location and keywords into search bars <br />
+PreCondition: User knows what keywords they want to search for and search is specified to Body Location <br /> 
+PostCondition: On success, list of problems and records containing user’s inputted keywords and near the specified body part location are displayed as entries in a list <br />
+Basic Flow: <br/>
+1. System displays a text field for user to input keywords <br/>
+2. User specifies type of search as body part location, enters keywords and clicks search icon or Enter <br/>
+3. Systems displays the results of the keyword search as a list with entries near the specified body part location<br/>
+Exceptions: <br/>
+	3. No record matches the keyword and/or no entry near the body location with those keywords found <br/>
+	3.1. User rerouted back to the search screen to search again <br/>
+
+
 
 Use Case Name: ViewRecordPhotos <br/>
 Participating Actor: patient or care provider <br/>
