@@ -1,0 +1,37 @@
+# Glossary and Information Services:<br/>
+
+
+## User <br/>
+Those individuals who use a specific software product or system. User activities can include data entry, queries and updates, the execution of batch operations, and the generation of reports [1]. <br/>
+can be patient or care provider in our case <br/>
+
+## System <br/>
+A collection of hardware, software, firmware, and documentation components organized to accomplish a specific function or set of related functions [1]. <br/>
+
+## User Interface <br/>
+The part of the application through which the end-user interacts with the system [1]. <br/>
+
+## Geolocation <br/>
+
+## Record <br/>
+A group of related fields [1]. <br/>
+
+## Interface <br/>
+A formal connection point defined between two independent applications for the purpose of data exchange [1]. <br/>
+
+## Field <br/>
+Synonym for a data element that contains a specific attribute's value; a single item of information in a record or row [1]. <br/>
+
+## Authentication <br/>
+The ability of each party in a transaction to verify the identity of the other parties [1]. <br/>
+
+## Test Case <br/>
+A defined set of database records, test inputs, execution conditions and anticipated results designed to exercise specific application components and verify compliance with design criteria and requirements. Contains detailed instructions for the set up, execution, and evaluation of the results for the test case [1]. <br/>
+
+## Unit Testing <br/>
+The isolated testing of each logical path of a specific implementation element or groups of related elements. The expected output from the execution of the logical path is pre- defined to allow comparisons of the planned output against the actual output [1]. <br/>
+
+# License
+
+This project is licensed under the [MIT License](
+
