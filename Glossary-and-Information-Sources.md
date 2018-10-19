@@ -33,5 +33,4 @@ The isolated testing of each logical path of a specific implementation element o
 
 # License
 
-This project is licensed under the [MIT License](
-
+This project is licensed under the [MIT License](https://github.com/CMPUT301F18T25/HealthX/blob/master/LICENSE)
