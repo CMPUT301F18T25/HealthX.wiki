@@ -399,12 +399,12 @@ Trigger: Viewing a problem’s record <br/>
 PreCondition: Record exists and click the delete button <br/>
 PostCondition: Problem and associated records get deleted <br/>
 Basic Flow: <br/>
-The patent clicks on a problem from the main menu.<br/>
-The problem and its records show up. <br/>
-The user clicks on delete problem at bottom of page. <br/>
-The user is asked to confirm that they want to delete. <br/>
-The problem is then deleted. <br/>
-The patient is returned to the main menu displaying their other problems. <br/>
+1. The patent clicks on a problem from the main menu.<br/>
+2. The problem and its records show up. <br/>
+3. The user clicks on delete problem at bottom of page. <br/>
+4. The user is asked to confirm that they want to delete. <br/>
+5. The problem is then deleted. <br/>
+6. The patient is returned to the main menu displaying their other problems. <br/>
 
 Use Case 21 <br/>
 Name: editProblem <br/>
@@ -414,17 +414,14 @@ Trigger: Viewing a problem’s record <br/>
 PreCondition: Record exists and click the edit button <br/>
 PostCondition: Problem gets edited <br/>
 Basic Flow: <br/>
-The user clicks on the Edit button from the swipe control on the record list<br/>
-The system displays a the record page with editable fields<br/>
-User edits the fields they want to update<br/>
-
-
-User clicks save button<br/>
-System updates the record and returns home<br/>
-
-
-User clicks back button<br/>
-System returns home<br/>
+1. The user clicks on the Edit button from the swipe control on the record list<br/>
+2. The system displays a the record page with editable fields<br/>
+3. User edits the fields they want to update<br/>
+4. User clicks save button<br/>
+5. System updates the record and returns home<br/>
+Exceptions<br/>
+4.1 User clicks back button<br/>
+4.1.1 System returns home<br/>
 
 
 
