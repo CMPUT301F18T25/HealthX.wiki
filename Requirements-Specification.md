@@ -378,19 +378,54 @@ Exceptions:<br/>
 	4.  If the user is a patient, the user must have access to the contact info of only the care providers registered in the same clinic as the user. If the user is a care provider, the user must have access to the contact info of only the patients registered under the user. <br/>
 
 
-Use Case Name: setNotificationFrequency <br/>
-Participating Actor: patient<br/>
-Goal: in case he forgets about taking photo, set a reminder<br/>
-Trigger: go to settings<br/>
+Use Case 19 <br/>
+Name: setNotificationFrequency <br/>
+Participating Actor: patient <br/>
+Goal: in case they forget about taking photo, set a reminder <br/>
+Trigger: go to settings <br/>
 PreCondition: get notification access <br/>
-PostCondition: notification shows up every certain days<br/>
+PostCondition: notification shows up every certain days <br/>
+Basic Flow: <br/>
+The patient starts at setting page <br/>
+The patient click Reminder frequency setting <br/>
+The patient chooses frequency of notifications. <br/>
+The patient clicks on set frequency. <br/>
 
-Use Case Name: deleteProblem As a patient, I want to delete a problem of mine.<br/>
-Participating Actor: patient<br/>
-Goal: Remove a problem<br/>
-Trigger: Viewing a problem’s record<br/>
-PreCondition: Record exists<br/>
-PostCondition: Problem and associated records get deleted<br/>
+Use Case 20 <br/>
+Name: deleteProblem <br/>
+Participating Actor: patient <br/>
+Goal: Remove a problem <br/>
+Trigger: Viewing a problem’s record <br/>
+PreCondition: Record exists and click the delete button <br/>
+PostCondition: Problem and associated records get deleted <br/>
+Basic Flow: <br/>
+The patent clicks on a problem from the main menu.<br/>
+The problem and its records show up. <br/>
+The user clicks on delete problem at bottom of page. <br/>
+The user is asked to confirm that they want to delete. <br/>
+The problem is then deleted. <br/>
+The patient is returned to the main menu displaying their other problems. <br/>
+
+Use Case 21 <br/>
+Name: editProblem <br/>
+Participating Actor: patient <br/>
+Goal: Edit a problem <br/>
+Trigger: Viewing a problem’s record <br/>
+PreCondition: Record exists and click the edit button <br/>
+PostCondition: Problem gets edited <br/>
+Basic Flow: <br/>
+The user clicks on the Edit button from the swipe control on the record list<br/>
+The system displays a the record page with editable fields<br/>
+User edits the fields they want to update<br/>
+
+
+User clicks save button<br/>
+System updates the record and returns home<br/>
+
+
+User clicks back button<br/>
+System returns home<br/>
+
 
 
 
