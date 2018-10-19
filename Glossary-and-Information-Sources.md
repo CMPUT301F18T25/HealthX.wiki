@@ -12,6 +12,7 @@ A collection of hardware, software, firmware, and documentation components organ
 The part of the application through which the end-user interacts with the system [1]. <br/>
 
 ## Geolocation <br/>
+TBD 
 
 ## Record <br/>
 A group of related fields [1]. <br/>
