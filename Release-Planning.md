@@ -1,36 +1,43 @@
-Project Part 3
+Initial stage<br/>
 
-Project Part 4
+By Part 3, Deadline (Friday, 2 November 2018)<br/>
+UML Class diagram <br/>
+Unit testing the classes<br/>
+User Interface<br/>
+Additionally implement Offline behaviour associated with <br/>
+Use cases to be implemented<br/>
+Sign up<br/>
+Login<br/>
+AddProblem<br/>
+EditProblem<br/>
+DeleteProblem<br/>
+AddRecord<br/>
+editRecordFromProblemList<br/>
+deleteRecordFromProblemList<br/>
+addPatient<br/>
+	
+By part 4, Deadline (Tuesday, 20 November 2018)<br/>
+Use cases to be implemented<br/>
+AddBodyLocationForRecord<br/>
+searchByKeyword<br/>
+searchByGeolocation<br/>
+searchByBodyLocation<br/>
+AddGeoLocationForRecord<br/>
+AddPhotoForRecord<br/>
+EditUserProfile<br/>
+GetContactInfoFromUsername<br/>
 
-Project Part 5
+By part 5, Deadline (Monday, 3 December 2018)<br/>
+Use cases to be implemented<br/>
+ViewPatientMap<br/>
+slideShowPhotos<br/>
+careProviderAddComments<br/>
+setNotificationFrequency<br/>
+careProviderNavigateAPatientProblem<br/>
+Video<br/>
 
-Release Planning:<br/>
 
-Pre Project Part 4:<br/>
-(easy, probably :)
-1 signUp<br/>
-2 login<br/>
-3 addProblem<br/>
-4 addRecord<br/>
-5 AddPhotoForRecord <br/>
-6 deleteRecordFromProblemList<br/>
-7 editRecordFromProblemList<br/>
-11 searchByKeyword <br/>
-18 getContactInfoByUsername <br/>
-20 deleteProblem<br/>
-21 editProblem<br/>
-(hard)<br/>
-Offline Behaviour<br/>
 
-What remains after part 4: 
-Use Case 8 EditUserProfile
-Use Case 9 SlideShowRecordPhotos
-Use Case 10 AddBodyLocationForRecord
-Use Case 12 searchByGeolocation
-Use Case 13 searchByBodyLocation
-Use Case 14 AddGeoLocationForRecord
-Use Case 15 careProviderNavigateAPatientProblem
-Use Case 16 careProviderAddPatients 
-Use Case 17 careProviderAddComments
-Use Case 19 setNotificationFrequency
-Use Case 22 ViewPatientMap
+WOW factor<br/>
+Change theme <br/>
+Ability to choose Sounds for reminders<br/>
