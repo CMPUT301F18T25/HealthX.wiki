@@ -60,7 +60,7 @@ Basic flow: <br/>
 2. User inputs record information into text fields and adds photos, geolocation, and body location if wanted and selects create record <br/>
 3. System returns user to record page view and shows created record in the list <br/>
 
-Use Case 5
+Use Case 5<br/>
 Name: AddPhotoForRecord <br/>
 Participating Actor: patient <br/>
 Goal: add a photo for a record<br/>
@@ -79,7 +79,7 @@ Exceptions:<br/>
 3.1 goes to 3<br/>
 
 
-Use Case 6
+Use Case 6<br/>
 Name: DeleteRecordInProblemList <br />
 Participating Actor: patient <br /> 
 Goal: Deletes a new record in the existing problem <br /> 
@@ -95,7 +95,7 @@ The application shows the updated list of records<br/>
 Exceptions:<br/>
 	???<br/>
 
-Use Case 7
+Use Case 7<br/>
 Name: EditRecordInProblemList <br />
 Participating Actor:  patient <br />
 Goal: edit an existing record to a existing problem <br />
@@ -116,7 +116,7 @@ The application shows the updated record<br/>
 	3.2 PhotoSizeTooLarge<br/>
 		3.2.1 the application shows the toast message indicating the new photo is invalid<br/>
 
-Use Case 8
+Use Case 8<br/>
 Name: EditUserProfile <br />
 Participating Actor:  patient <br/>
 Goal: update user contact information <br/>
@@ -138,7 +138,7 @@ The app shows the updated user profile<br/>
 
 
 
-Use Case 9
+Use Case 9<br/>
 Name: SlideShowRecordPhotos <br/>
 Participating Actor: patient or care provider <br/>
 Goal: open slideshow of photographs for the current record <br/>
@@ -155,7 +155,7 @@ Exceptions: <br/>
 
 
 
-Use Case 10
+Use Case 10<br/>
 Name: AddBodyLocationForRecord <br/>
 Participating Actor: patient<br/>
 Goal: Add a geo-location for a record<br/>
@@ -423,7 +423,6 @@ Basic Flow: <br/>
 Exceptions<br/>
 4.1 User clicks back button<br/>
 4.1.1 System returns home<br/>
-
 
 
 
