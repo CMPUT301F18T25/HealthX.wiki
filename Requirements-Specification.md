@@ -137,6 +137,57 @@ The app shows the updated user profile<br/>
 			3.1.1 the app shows the toast message indicating which component is invalid<br/>
 
 
+
+Use Case 9
+Name: SlideShowRecordPhotos <br/>
+Participating Actor: patient or care provider <br/>
+Goal: open slideshow of photographs for the current record <br/>
+Trigger: click view photos button <br/>
+PreCondition: user is viewing a specific record <br/>
+PostCondition: slideshow of old photos is opened <br/>
+Basic Flow:<br/>
+System shows all photos related to the medical problem <br/>
+When user clicks on a “View Slideshow button” a slideshow of photos appears ordered by date when the photos were taken <br/>
+Exceptions: <br/>
+2. The photo library is empty <br/>
+2.1. Slideshow button when clicked will produce an error message: <br/>
+”There are no photos” <br/>
+
+
+
+Use Case 10
+Name: AddBodyLocationForRecord <br/>
+Participating Actor: patient<br/>
+Goal: Add a geo-location for a record<br/>
+Trigger: After taking a photo, the cut-out-doll view shows up  <br/>
+PreCondition: click on the cut-out-doll image  <br/>
+PostCondition: pin the photo on the body location <br/>
+Basic Flow: <br />
+The system displays the cut out doll view of the body  <br />
+The user selects the location where the record would be located <br />
+The record is updated with the body location  <br />
+The system returns back to the previous page <br />
+Exceptions:<br/>
+	2. The user wants to select a location that doesn’t exist in the cut out (such as toenail) <br/>
+2.1. The user will need to select the closest location to where the issue is (nail -> foot) <br/>
+
+
+Use Case 11
+Name: searchByKeyword <br/>
+Participating Actor: Patient <br/>
+Goal: User finds entries containing specified keywords <br/>
+Trigger: User clicks the search bar <br/>
+PreCondition: User knows what keywords they want to search for <br/>
+PostCondition: On success, list of problems and records containing user’s inputted keywords are displayed as entries in a list <br/>
+Basic Flow: <br/>
+System displays a text field for user to input keywords <br/>
+User enters keywords and clicks search icon or Enter <br/>
+Systems displays the results of the keyword search as a list <br/>
+Exceptions: <br/>
+	3. No record matches the keyword <br/>
+	3.1. User rerouted back to the search screen to search again <br/>
+
+
 Use Case Name: ViewRecordPhotos <br/>
 Participating Actor: patient or care provider <br/>
 Goal: open gallery of photographs for the current record <br/>
@@ -227,3 +278,6 @@ Goal: Remove a problem<br/>
 Trigger: Viewing a problem’s record<br/>
 PreCondition: Record exists<br/>
 PostCondition: Problem and associated records get deleted<br/>
+
+
+
