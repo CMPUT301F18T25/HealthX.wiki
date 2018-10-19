@@ -1,8 +1,6 @@
 # USE CASES
 
-
-### Use Case 1 <br/>
-
+Use Case 1 <br/>
 Name: signUp <br/>
 User stories: US 03.01.01, US 03.01.02, 03.01.03<br/>
 Participating actor: Patient or Care Provider <br/>
@@ -10,7 +8,7 @@ Goal: Create an account for the user <br/>
 Trigger: User selects sign up button <br/>
 PreCondition: User inputs valid user id, email, phone_number, and type of user (Patient or Care Provider) and clicks create account button <br/>
 PostCondition: On success, account is created for user <br/>
-##### Basic flow: <br/>
+Basic flow: <br/>
 1. System displays text fields for user id, email, and phone number input from the user as well as a button to indicate the type of user account they are creating <br/>
 2. User enters information and selects create account button <br/>
 3. System creates user account and returns to login page <br/>
@@ -20,7 +18,7 @@ Exceptions: <br/>
 3.2. System returns to step 1 <br/>
 
 
-### Use Case 2 <br/>
+Use Case 2 <br/>
 User stories: US 01.02.01<br/>
 Name: login <br/>
 Participating actor:  Patient or Care Provider <br/>
@@ -28,7 +26,7 @@ Goal: To log into the app with specified account <br/>
 Trigger: User selects login button <br/>
 PreCondition: User inputs account information associated with an existing account <br/>
 PostCondition: On success, user is logged into the app with the account information they entered <br/>
-##### Basic flow: <br/>
+Basic flow: <br/>
 1. System displays login page with text fields for login information <br/>
 2. User inputs login information into text fields and selects login <br/>
 3. System validates information and displays the main page of the user account <br/>
@@ -37,7 +35,7 @@ Exceptions: <br/>
 3.1. System displays an error <br/>
 3.2. System returns to step 1 <br/>
 
-### Use Case 3 <br/>
+Use Case 3 <br/>
 User stories: 01.01.01, 01.01.02, 01.01.03, 08.01.01<br/>
 Name: addProblem <br/>
 Participating actor: Patient <br/>
@@ -45,20 +43,20 @@ Goal: Create a new problem entry <br/>
 Trigger: User clicks add problem button <br/>
 PreCondition: User enters title, date, and description of the problem and clicks create problem button <br/>
 PostCondition: On success, go to problem page view with user’s added entry <br/>
-##### Basic flow: <br/>
+Basic flow: <br/>
 1. System displays text fields for problem title, date, and description <br/>
 2. User inputs problem information into text fields and selects create problem <br/>
 3. System returns user to problem page view and shows created problem in the list <br/>
 Exceptions: <br/>
 2. If User inputs title over 30 characters or task description over 300 characters
-2.1 System displays error and returns to step 1
+2.1 System displays error and returns to step 1 <br/>
 3. If User leaves title blank <br/>
 3.1. System returns to step 1 <br/>
-3. If User adds problem while offline
-3.2 System synchronizes the change when connectivity regained
+3. If User adds problem while offline</br>
+3.2 System synchronizes the change when connectivity regained <br/>
 
 
-### Use Case 4 <br/>
+Use Case 4 <br/>
 User stories: 02.02.01, 02.03.01, 02.04.01, 02.05.01, 02.06.01, 02.08.01, 0.8.01.01<br/>
 Name: addRecord <br/>
 Participating Actor: Patient<br/>
@@ -66,15 +64,15 @@ Goal: Create a new record for an existing problem<br/>
 Trigger: User clicks add record button <br/>
 PreCondition: User enters selective information and clicks create record button <br/>
 PostCondition: On success, go to record page view with user’s added entry <br/>
-##### Basic flow: <br/>
+Basic flow: <br/>
 1. System displays text fields for record title, comment as well as input fields for photos, geolocation, and body location <br/>
 2. User inputs record information into text fields and adds photos, geolocation, and body location if wanted and selects create record <br/>
 3. System returns user to record page view and shows created record in the list with timestamp of when it was created <br/>
-Exceptions:
-3. If User adds record while offline
-3.2 System synchronizes the change when connectivity regained
+Exceptions: <br/>
+3. If User adds record while offline <br/>
+3.2 System synchronizes the change when connectivity regained <br/>
 
-### Use Case 5
+Use Case 5 <br/>
 Name: AddPhotoForRecord <br/>
 User stories: 09.01.01, 09.01.02, 09.03.01<br/>
 Participating Actor: patient <br/>
@@ -82,7 +80,7 @@ Goal: add a photo for a record<br/>
 Trigger: click the addPhoto button <br/>
 PreCondition: get the access for using camera and gallery <br/>
 PostCondition: open the camera, allow user to take a photo, and save the photo <br/>
-##### Basic Flow:<br/>
+Basic Flow:<br/>
 1. User press the button for taking photo<br/>
 2. The application gets the permission of user’s camera and gallery<br/>
 3. User open the camera and take a photo<br/>
@@ -92,35 +90,36 @@ Exceptions:<br/>
 2.1 goes to 2<br/>
 3. Photo size too large <br/>
 3.1 goes to 3<br/>
-4. Over 10 photos limit saved
-4.1 system displays error
-4.2 system goes back to record page 
+4. Over 10 photos limit saved <br/>
+4.1 system displays error <br/>
+4.2 system goes back to record page  <br /> 
 
-### Use Case 6
+Use Case 6 <br/>
 Name: deleteRecordFromProblemList <br />
 Participating Actor: patient <br /> 
 Goal: Deletes a new record in the existing problem <br /> 
 Trigger: Swipe right on record (to delete) <br />
 PreCondition: there exists a record such that it can be edited and the user swipes right <br />
 PostCondition: the problem list is updated with <br />
-##### Basic Flow:<br/>
+Basic Flow:<br/>
 1. User select the delete option for an existing record<br/>
 2. The application prompts the user whether he really wants to delete it or not<br/>
 3. User confirms to delete<br/>
 4. The application updates the database<br/>
 5. The application shows the updated list of records<br/>
 Exceptions: <br/>
-4. If user deletes the record offline
+4. If user deletes the record offline <br/>
 4.1. The application synchronizes the change when connectivity regained
 
-### Use Case 7
+
+Use Case 7
 Name: editRecordInProblemList <br />
 Participating Actor:  patient <br />
 Goal: edit an existing record to a existing problem <br />
 Trigger: swipe left on record (to edit) <br />
 PreCondition: there exists a record such that it can be edited and user swipes left<br />
 PostCondition: edited record is in the problem list <br /> 
-##### Basic Flow:<br/>
+Basic Flow:<br/>
 1. User select the edit option for an existing record<br/>
 2. The application shows the user interface for EditRecord<br/>
 3. User makes change to title/comment/date/geo-location/body location/photo<br/>
@@ -135,7 +134,7 @@ The application shows the updated record<br/>
 	5. If user edits the record offline
 	5.1. The application synchronizes the change when connectivity regained
 
-### Use Case 8
+Use Case 8
 Name: EditUserProfile <br />
 User stories: 03.02.01<br/>
 Participating Actor:  patient <br/>
@@ -143,7 +142,7 @@ Goal: update user contact information <br/>
 Trigger: click edit profile button <br />
 PreCondition: user is logged in <br />
 PostCondition: user data updated and saved <br />
-##### Basic Flow:
+Basic Flow:
 1. User clicks the edit button in his profile<br/>
 2. The app goes to the sign up UI filled with current user info<br/>
 3. User makes changes to his profile<br/>
@@ -155,7 +154,7 @@ PostCondition: user data updated and saved <br />
 			3.1 user id exists, Name/Email/PhoneNumber contains inappropriate characters<br/>
 			3.1.1 the app shows the toast message indicating which component is invalid<br/>
 
-### Use Case 9
+Use Case 9
 Name: SlideShowRecordPhotos <br/>
 User stories: 02.10.01, 09.01.01<br/>
 Participating Actor: patient or care provider <br/>
@@ -163,7 +162,7 @@ Goal: open slideshow of photographs for the current record <br/>
 Trigger: click view photos button <br/>
 PreCondition: user is viewing a specific record <br/>
 PostCondition: slideshow of old photos is opened <br/>
-##### Basic Flow:<br/>
+Basic Flow:<br/>
 1. System shows all photos related to the medical problem <br/>
 2. When user clicks on a “View Slideshow button” a slideshow of photos appears ordered by date when the photos were taken <br/>
 Exceptions: <br/>
@@ -171,24 +170,25 @@ Exceptions: <br/>
 2.1. Slideshow button when clicked will produce an error message: <br/>
 ”There are no photos” <br/>
 
-### Use Case 10
+Use Case 10
 Name: AddBodyLocationForRecord <br/>
-User stories: 11.01.01, 11.02.01, 11.03.01, 11.04.01<br/>
+User stories: 11.01.01, 11.02.01, 11.03.01, 11.04.01 <br/>
 Participating Actor: patient<br/>
 Goal: Add a geo-location for a record<br/>
 Trigger: After taking a photo, the cut-out-doll view shows up  <br/>
 PreCondition: click on the cut-out-doll image  <br/>
 PostCondition: pin the photo on the body location <br/>
-##### Basic Flow: <br />
+Basic Flow: <br />
 1. The system displays the cut out doll view of the body  <br />
 2. The user selects the location where the record would be located <br />
 3. The record is updated with the body location  <br />
 4. The system returns back to the previous page <br />
 Exceptions:<br/>
-	2. User wants to select either front or back
+	2. User wants to select either front or back <br/>
 
 
-### Use Case 11 <br/>
+
+Use Case 11 <br/>
 Name: searchByKeyword <br/>
 User stories: 04.01.01<br/>
 Participating Actor: Patient <br/>
@@ -196,7 +196,7 @@ Goal: User finds entries containing specified keywords <br/>
 Trigger: User clicks the search bar <br/>
 PreCondition: User knows what keywords they want to search for <br/>
 PostCondition: On success, list of problems and records containing user’s inputted keywords are displayed as entries in a list <br/>
-##### Basic Flow: <br/>
+Basic Flow: <br/>
 1. System displays a text field for user to input keywords <br/>
 2. User enters keywords and clicks search icon or Enter <br/>
 3. Systems displays the results of the keyword search as a list <br/>
@@ -204,7 +204,7 @@ Exceptions: <br/>
 	3. No record matches the keyword <br/>
 	3.1. User rerouted back to the search screen to search again <br/>
 
-### Use Case 12 <br/>
+Use Case 12 <br/>
 Name: searchByGeolocation <br/>
 User stories: 04.02.01<br/>
 Participating Actor: Patient <br />
@@ -212,7 +212,7 @@ Goal: User finds entries containing specified keywords and near the specified ge
 Trigger: User inputs geolocation and keywords into search bars <br/>
 PreCondition: User knows what keywords they want to search for and search is specified to Geolocation <br/> 
 PostCondition: On success, list of problems and records containing user’s inputted keywords and near the specified geolocation are displayed as entries in a list <br/>
-##### Basic Flow: <br/>
+Basic Flow: <br/>
 1. System displays a text field for user to input keywords <br/>
 2. User specifies type of search as geolocation, enters keywords and clicks search icon or Enter <br/>
 3. Systems displays the results of the keyword search as a list with entries near the specified geolocation<br/>
@@ -222,7 +222,7 @@ Exceptions: <br/>
 
 
 
-### Use Case 13 <br/>
+Use Case 13 <br/>
 Name: searchByBodyLocation <br />
 User stories: 04.03.01<br/>
 Participating Actor: Patient <br />
@@ -238,7 +238,7 @@ Exceptions: <br/>
 	3. No record matches the keyword and/or no entry near the body location with those keywords found <br/>
 	3.1. User rerouted back to the search screen to search again <br/>
 
-### Use Case 14
+Use Case 14
 Name: AddGeoLocationForRecord <br />
 User stories: 10.01.01<br/>
 Participating Actor:  Patient <br />
@@ -250,13 +250,13 @@ PostCondition: Record has a location <br />
 Basic Flow: <br />
 1.The system displays a Textfield as well as a map view  <br />
 2.The user selects the location on the map or enters coordinates <br />
-3.The record is updated with the location  <br />
+3.The record is updated with the location  <br/>
 4. The system returns back to the previous page <br />
 Exceptions: <br/>
 	2. The user wants to select a location that doesn’t exist<br/>
 2.1. The system responds with a error message and prompting the user to find another location for the record  <br/>
 
-### Use Case 15 <br/>
+Use Case 15 <br/>
 Name: careProviderNavigateAPatientProblemorRecord<br />
 User stories: 07.01.01<br/>
 Participating Actor: Care Provider <br /> 
@@ -265,16 +265,16 @@ Trigger: care provider logged in, click on a specific patient (and problem)<br /
 PreCondition: care provider has a patient<br />
 PostCondition: go to the related info for a patient<br />
 Basic Flow: <br/>
-1. The System displays a search field and a listview of all the patients that are registered  to the user.<br/>
+1. The System displays a search field and a listview of all the patients that are registered to the user.<br/>
 2. The user either searches the patient by name  or selects from the list<br/>
 3. The system displays all the problems history of the selected patient<br/>
-4. Care provider selects a problem
-5. System displays the details of the patient’s problem
+4. Care provider selects a problem <br/>
+5. System displays the details of the patient’s problem <br/>
 Exceptions:<br/>
 	2. The User searches a name that is not registered in the database. <br/>
 	2.1. The System displays a “no results found” message. <br/>
 
-### Use Case 16 <br/>
+Use Case 16 <br/>
 Name: careProviderAddPatients <br />
 User stories: 07.01.01<br/>
 Participating Actor: care provider <br />
@@ -295,7 +295,7 @@ Exceptions:<br/>
 	3.2 The system displays a message stating the patients is already registered. <br/>
 	
 
-### Use Case 17
+Use Case 17
 Name: careProviderAddComments <br/>
 User stories: 07.01.01<br/>
 Participating Actor: care provider <br/>
@@ -320,7 +320,7 @@ Exceptions:<br/>
 	7.1 The system displays a message to enter the information and highlights the required text field.<br/>
 
 
-### Use Case 18 <br/>
+Use Case 18 <br/>
 Name: getContactInfoByUsername <br /> 
 User stories: 03.03.01<br/>
 Participating Actor: Patient or Care Provider<br/>
@@ -333,7 +333,7 @@ Basic Flow: <br/>
 2. The user click on the problem or the patients from the list.  <br/>
 3. The associated contact info of the care provider or the user is shown.  <br/>
 
-### Use Case 19 <br/>
+Use Case 19 <br/>
 Name: setNotificationFrequency <br/>
 User stories: 02.09.01<br/>
 Participating Actor: Patient <br/>
@@ -347,7 +347,7 @@ Basic Flow: <br/>
 3. The patient chooses frequency of notifications. <br/>
 4. The patient clicks on set frequency. <br/>
 
-### Use Case 20 <br/>
+Use Case 20 <br/>
 Name: deleteProblem <br/>
 User stories: 01.04.01, 08.01.01 <br/>
 Participating Actor: patient <br/>
@@ -362,11 +362,11 @@ Basic Flow: <br/>
 4. The user is asked to confirm that they want to delete. <br/>
 5. The problem is then deleted. <br/>
 6. The patient is returned to the main menu displaying their other problems. <br/>
-Exceptions:
-3. If User deletes problem while offline
-3.2. System synchronizes the change when connectivity regained
+Exceptions: <br/>
+3. If User deletes problem while offline <br/>
+3.2. System synchronizes the change when connectivity regained </br>
 
-### Use Case 21 <br/>
+Use Case 21 <br/>
 Name: editProblem <br/>
 User stories: 01.03.01, 08.01.01<br/>
 Participating Actor: patient <br/>
@@ -375,7 +375,7 @@ Trigger: Viewing a problem’s record <br/>
 PreCondition: Record exists and click the edit button <br/>
 PostCondition: Problem gets edited <br/>
 Basic Flow: <br/>
-1. The user clicks on the Edit button from the swipe control on the record list<br/>
+1. The user clicks on the Edit button from the swipe control on the record list <br/>
 2. The system displays a the record page with editable fields<br/>
 3. User edits the fields they want to update<br/>
 4. 
@@ -384,11 +384,11 @@ System updates the record and returns home<br/>
 5.
 User clicks back button<br/>
 System returns home<br/>
-Exceptions:
-4. If User edits a problem while offline
-4.1 System synchronizes the change when connectivity regained
+Exceptions: <br/>
+4. If User edits a problem while offline <br/>
+4.1 System synchronizes the change when connectivity regained <br/>
 
-### Use Case 22<br/>
+Use Case 22<br/>
 Name: ViewPatientMap<br/>
 User stories: 10.02.01, 10.03.01<br/>
 Participating Actor: care provider<br/>
@@ -401,4 +401,10 @@ Basic Flow: <br/>
 2. System displays a map page with icons indicating the patient's record locations<br/>
 3. User clicks back button<br/>
 4. System returns home with that patient selected<br/>
+
+
+
+
+
+
 
