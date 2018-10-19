@@ -172,7 +172,7 @@ Exceptions:<br/>
 2.1. The user will need to select the closest location to where the issue is (nail -> foot) <br/>
 
 
-Use Case 11
+Use Case 11 <br/>
 Name: searchByKeyword <br/>
 Participating Actor: Patient <br/>
 Goal: User finds entries containing specified keywords <br/>
@@ -187,7 +187,7 @@ Exceptions: <br/>
 	3. No record matches the keyword <br/>
 	3.1. User rerouted back to the search screen to search again <br/>
 
-Use Case 12
+Use Case 12 <br/>
 Name: searchByGeolocation <br/>
 Participating Actor: Patient <br />
 Goal: User finds entries containing specified keywords and near the specified geolocation <br/>
@@ -204,7 +204,7 @@ Exceptions: <br/>
 
 
 
-Use Case 13
+Use Case 13 <br/>
 Name: searchByBodyLocation <br />
 Participating Actor: Patient <br />
 Goal: User finds entries containing specified keywords and near the specified body part location <br/>
