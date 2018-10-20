@@ -41,3 +41,4 @@ Video<br/>
 WOW factor<br/>
 Change theme <br/>
 Ability to choose Sounds for reminders<br/>
+Splash screen <br/>
