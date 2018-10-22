@@ -32,6 +32,9 @@ A defined set of database records, test inputs, execution conditions and anticip
 ## Unit Testing <br/>
 The isolated testing of each logical path of a specific implementation element or groups of related elements. The expected output from the execution of the logical path is pre- defined to allow comparisons of the planned output against the actual output [1]. <br/>
 
+# References
+1. Glossary of Software Engineering Terms, Version 1.0d. 2006. Digital Publications LLC. http://www.shellmethod.com/refs/seglossary.pdf
+
 # License
 
 This project is licensed under the [MIT License](https://github.com/CMPUT301F18T25/HealthX/blob/master/LICENSE)
