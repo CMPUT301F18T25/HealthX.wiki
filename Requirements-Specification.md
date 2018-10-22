@@ -276,7 +276,7 @@ _Exceptions_:<br/>
 
 ### Use Case 16 <br/>
 Name: careProviderAddPatients <br />
-User stories: 07.01.01<br/>
+User stories: 07.01.02<br/>
 Participating Actor: care provider <br />
 Goal: Add Patients to a care provider <br /> 
 Trigger: care provider logged in, click on add patient button<br />
@@ -297,7 +297,7 @@ _Exceptions_:<br/>
 
 ### Use Case 17
 Name: careProviderAddComments <br/>
-User stories: 07.01.01<br/>
+User stories: 07.01.03<br/>
 Participating Actor: care provider <br/>
 Goal: Add comment to patients problems <br/>
 Trigger: add comment button <br/>
