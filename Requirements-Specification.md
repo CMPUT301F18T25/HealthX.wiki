@@ -258,7 +258,7 @@ _Exceptions_: <br/>
 
 ### Use Case 15 <br/>
 Name: careProviderNavigateAPatientProblemorRecord<br />
-User stories: 07.01.02<br/>
+User stories: 07.01.01<br/>
 Participating Actor: Care Provider <br /> 
 Goal: see all the problems for a patient<br />
 Trigger: care provider logged in, click on a specific patient (and problem)<br />
@@ -297,7 +297,7 @@ _Exceptions_:<br/>
 
 ### Use Case 17
 Name: careProviderAddComments <br/>
-User stories: 02.07.01, 07.01.03<br/>
+User stories: 07.01.01<br/>
 Participating Actor: care provider <br/>
 Goal: Add comment to patients problems <br/>
 Trigger: add comment button <br/>
