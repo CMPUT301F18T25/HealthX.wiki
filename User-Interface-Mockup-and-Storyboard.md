@@ -2,6 +2,10 @@ Storyboard: [Storyboard](https://github.com/CMPUT301F18T25/HealthX/blob/master/s
 MainUIs: [MainUIs](https://github.com/CMPUT301F18T25/HealthX/blob/master/MainUIs.pdf)<br/>
 
 ## Main User Interfaces<br/>
+#### *Splash Screen*<br/>
+###### elements: logo<br/>
+<img src="https://image.ibb.co/gihxMV/14.png" width="30%" height="30%" hspace="20"/><br/>
+------
 #### *Login Page*<br/>
 ###### elements: user_id, contact_info, option to sign up<br/>
 <img src="https://image.ibb.co/giLWff/1.jpg" width="35%" height="35%" hspace="20"/><br/>
@@ -47,8 +51,8 @@ MainUIs: [MainUIs](https://github.com/CMPUT301F18T25/HealthX/blob/master/MainUIs
 <img src="https://image.ibb.co/iAQdt0/11.jpg" width="40%" height="40%" hspace="20"/><br/>
 ------
 #### *Add New Record*<br/>
-###### elements: Title, description, save button, button for taking photo&body picture, button for adding geo-location<br/>
-<img src="https://image.ibb.co/fMRjY0/12.jpg" width="40%" height="40%" hspace="20"/><br/>
+###### elements: Title, description, save button, button for adding photos, button for adding body pictures, button for adding geo-location<br/>
+<img src="https://image.ibb.co/jYPYvq/12.png" width="40%" height="40%" hspace="20"/><br/>
 ------
 #### *Add geo-location*<br/>
 ###### elements: Map, pin<br/>
@@ -57,6 +61,10 @@ MainUIs: [MainUIs](https://github.com/CMPUT301F18T25/HealthX/blob/master/MainUIs
 #### *Add photo*<br/>
 ###### elements: camera<br/>
 <img src="https://image.ibb.co/dCtbff/14.jpg" width="40%" height="40%" hspace="20"/><br/>
+------
+#### *Upload body picture*<br/>
+###### elements: gallery, cancel button, preceed button<br/>
+<img src="https://image.ibb.co/cDpNoA/13.png" width="35%" height="35%" hspace="20"/><br/>
 ------
 #### *Add Body Location*<br/>
 ###### elements: body location picture, pin, spinner, save button<br/>
