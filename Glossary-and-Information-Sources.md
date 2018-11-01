@@ -34,7 +34,16 @@ The isolated testing of each logical path of a specific implementation element o
 Patients can record and score their symptoms. They can also connect with other patients suffering the same </br>
 symptoms. This app costs $5.99 on Google Play.</br>
 
-* [Symple](https://itunes.apple.com/us/app/symple-symptom-tracker/id479818115?mt=8). Allows users to track physical symptoms in the form of bar charts. Allows patients to export their data to .csv format. Free on the apple store.
+* [Doctor On Demand](https://play.google.com/store/apps/details?id=com.doctorondemand.android.patient&hl=en_CA). Allows patients to connect to care providers via video chat over the internet 24/7. Users can also request medication delivery, and schedule appointments in person. This app is free.
+
+* [Symple](https://itunes.apple.com/us/app/symple-symptom-tracker/id479818115?mt=8). Allows users to track </br>
+physical symptoms in the form of bar charts. Allows patients to export their data to .csv format. Free on </br>
+the apple store.</br>
+
+* [TroveSkin](https://play.google.com/store/apps/details?id=com.trove). Allows users to take selfies and </br>
+automatically assess their skin health. Allows comparisons over time and gives tips to improve skincare.
+This</br>
+app is free.</br>
 
 # References
 1. Glossary of Software Engineering Terms, Version 1.0d. 2006. Digital Publications LLC. http://www.shellmethod.com/refs/seglossary.pdf
