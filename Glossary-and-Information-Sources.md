@@ -11,11 +11,8 @@ A collection of hardware, software, firmware, and documentation components organ
 ## User Interface <br/>
 The part of the application through which the end-user interacts with the system [1]. <br/>
 
-## Geolocation <br/>
-TBD 
-
 ## Record <br/>
-A group of related fields [1]. <br/>
+A group of fields related to a user problem, and giving info about the problem [1]. <br/>
 
 ## Interface <br/>
 A formal connection point defined between two independent applications for the purpose of data exchange [1]. <br/>
