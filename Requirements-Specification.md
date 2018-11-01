@@ -72,6 +72,15 @@ _Exceptions_: <br/>
 3. If User adds record while offline <br/>
 3.2 System synchronizes the change when connectivity regained <br/>
 
+### Use Case <br/>
+User story: 02.01.01 <br/>
+Name: ViewRecord <br/>
+Participating Actor: patient and care provider <br/>
+Goal: View records for a given problem <br/>
+Trigger: The user has selected a problem form the list <br/>
+PreCondition : There are problems with records for the user to select <br/>
+PostCondition : The user is able to successfully view the records <br/>
+
 ### Use Case 5 <br/>
 Name: AddPhotoForRecord <br/>
 User stories: 09.01.01, 09.01.02, 09.03.01<br/>
@@ -254,7 +263,7 @@ PostCondition: Record has a location <br />
 4. The system returns back to the previous page <br />
 _Exceptions_: <br/>
 	2. The user wants to select a location that doesn’t exist<br/>
-2.1. The system responds with a error message and prompting the user to find another location for the record  <br/>
+2.1. The system responds with an error message and prompting the user to find another location for the record  <br/>
 
 ### Use Case 15 <br/>
 Name: careProviderNavigateAPatientProblemorRecord<br />
