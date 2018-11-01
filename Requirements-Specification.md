@@ -5,7 +5,7 @@ Name: signUp <br/>
 User stories: US 03.01.01, US 03.01.02, 03.01.03<br/>
 Participating actor: Patient or Care Provider <br/>
 Goal: Create an account for the user <br/>
-Trigger: User selects sign up button <br/>
+Trigger: User selects sign up on main page <br/>
 PreCondition: User inputs valid user id, email, phone_number, and type of user (Patient or Care Provider) and clicks create account button <br/>
 PostCondition: On success, account is created for user <br/>
 ##### Basic flow: <br/>
@@ -23,7 +23,7 @@ User stories: US 01.02.01<br/>
 Name: login <br/>
 Participating actor:  Patient or Care Provider <br/>
 Goal: To log into the app with specified account <br/>
-Trigger: User selects login button <br/>
+Trigger: User selects login on first page <br/>
 PreCondition: User inputs account information associated with an existing account <br/>
 PostCondition: On success, user is logged into the app with the account information they entered <br/>
 ##### Basic flow: <br/>
@@ -40,7 +40,7 @@ User stories: 01.01.01, 01.01.02, 01.01.03, 08.01.01<br/>
 Name: addProblem <br/>
 Participating actor: Patient <br/>
 Goal: Create a new problem entry <br/>
-Trigger: User clicks add problem button <br/>
+Trigger: User selects add icon after inputting problem information <br/>
 PreCondition: User enters title, date, and description of the problem and clicks create problem button <br/>
 PostCondition: On success, go to problem page view with user’s added entry <br/>
 ##### Basic flow: <br/>
@@ -61,7 +61,7 @@ User stories: 02.02.01, 02.03.01, 02.04.01, 02.05.01, 02.06.01, 02.08.01, 0.8.01
 Name: addRecord <br/>
 Participating Actor: Patient<br/>
 Goal: Create a new record for an existing problem<br/>
-Trigger: User clicks add record button <br/>
+Trigger: User selects add icon after inputting record information <br/>
 PreCondition: User enters selective information and clicks create record button <br/>
 PostCondition: On success, go to record page view with user’s added entry <br/>
 ##### Basic flow: <br/>
@@ -77,7 +77,7 @@ User story: 02.01.01 <br/>
 Name: ViewRecord <br/>
 Participating Actor: patient and care provider <br/>
 Goal: View records for a given problem <br/>
-Trigger: The user has selected a problem form the list <br/>
+Trigger: The user selects a problem from the list <br/>
 PreCondition : There are problems with records for the user to select <br/>
 PostCondition : The user is able to successfully view the records <br/>
 
@@ -86,7 +86,7 @@ Name: AddPhotoForRecord <br/>
 User stories: 09.01.01, 09.01.02, 09.03.01<br/>
 Participating Actor: patient <br/>
 Goal: add a photo for a record<br/>
-Trigger: click the addPhoto button <br/>
+Trigger: user selects camera icon to access camera and takes a picture <br/>
 PreCondition: get the access for using camera and gallery <br/>
 PostCondition: open the camera, allow user to take a photo, and save the photo <br/>
 ##### Basic Flow:<br/>
@@ -109,7 +109,7 @@ Participating Actor: patient <br />
 Goal: Deletes a new record in the existing problem <br /> 
 Trigger: Swipe right on record (to delete) <br />
 PreCondition: there exists a record such that it can be edited and the user swipes right <br />
-PostCondition: the problem list is updated with <br />
+PostCondition: the problem list is updated with selected problem deleted <br />
 ##### Basic Flow:<br/>
 1. User select the delete option for an existing record<br/>
 2. The application prompts the user whether he really wants to delete it or not<br/>
@@ -148,7 +148,7 @@ Name: EditUserProfile <br />
 User stories: 03.02.01<br/>
 Participating Actor:  patient <br/>
 Goal: update user contact information <br/>
-Trigger: click edit profile button <br />
+Trigger: User selects person icon to edit their profile <br />
 PreCondition: user is logged in <br />
 PostCondition: user data updated and saved <br />
 ##### Basic Flow:
@@ -168,7 +168,7 @@ Name: SlideShowRecordPhotos <br/>
 User stories: 02.10.01, 09.02.01<br/>
 Participating Actor: patient or care provider <br/>
 Goal: open slideshow of photographs for the current record <br/>
-Trigger: click view photos button <br/>
+Trigger: User selects photo library to view slideshow <br/>
 PreCondition: user is viewing a specific record <br/>
 PostCondition: slideshow of old photos is opened <br/>
 ##### Basic Flow:<br/>
@@ -183,7 +183,7 @@ _Exceptions_: <br/>
 Name: AddBodyLocationForRecord <br/>
 User stories: 11.01.01, 11.02.01, 11.03.01, 11.04.01 <br/>
 Participating Actor: patient<br/>
-Goal: Add a geo-location for a record<br/>
+Goal: Add a body location for a record<br/>
 Trigger: After taking a photo, the cut-out-doll view shows up  <br/>
 PreCondition: click on the cut-out-doll image  <br/>
 PostCondition: pin the photo on the body location <br/>
@@ -202,7 +202,7 @@ Name: searchByKeyword <br/>
 User stories: 04.01.01<br/>
 Participating Actor: Patient <br/>
 Goal: User finds entries containing specified keywords <br/>
-Trigger: User clicks the search bar <br/>
+Trigger: User enters keywords into the search bar and selects search button or enter <br/>
 PreCondition: User knows what keywords they want to search for <br/>
 PostCondition: On success, list of problems and records containing user’s inputted keywords are displayed as entries in a list <br/>
 ##### Basic Flow: <br/>
@@ -218,7 +218,7 @@ Name: searchByGeolocation <br/>
 User stories: 04.02.01<br/>
 Participating Actor: Patient <br />
 Goal: User finds entries containing specified keywords and near the specified geolocation <br/>
-Trigger: User inputs geolocation and keywords into search bars <br/>
+Trigger: User inputs geolocation and keywords into search bars and selects search <br/>
 PreCondition: User knows what keywords they want to search for and search is specified to Geolocation <br/> 
 PostCondition: On success, list of problems and records containing user’s inputted keywords and near the specified geolocation are displayed as entries in a list <br/>
 ##### Basic Flow: <br/>
@@ -236,7 +236,7 @@ Name: searchByBodyLocation <br />
 User stories: 04.03.01<br/>
 Participating Actor: Patient <br />
 Goal: User finds entries containing specified keywords and near the specified body part location <br/>
-Trigger: User inputs body part location and keywords into search bars <br />
+Trigger: User inputs body part location and keywords into search bars and selects search <br />
 PreCondition: User knows what keywords they want to search for and search is specified to Body Location <br /> 
 PostCondition: On success, list of problems and records containing user’s inputted keywords and near the specified body part location are displayed as entries in a list <br />
 ##### Basic Flow: <br/>
@@ -266,11 +266,11 @@ _Exceptions_: <br/>
 2.1. The system responds with an error message and prompting the user to find another location for the record  <br/>
 
 ### Use Case 15 <br/>
-Name: careProviderNavigateAPatientProblemorRecord<br />
-User stories: 07.01.01<br/>
+Name: careProviderNavigateAPatientProblemOrRecord<br />
+User stories: 07.01.02<br/>
 Participating Actor: Care Provider <br /> 
 Goal: see all the problems for a patient<br />
-Trigger: care provider logged in, click on a specific patient (and problem)<br />
+Trigger: care provider logged in and selects a specific patient (and problem)<br />
 PreCondition: care provider has a patient<br />
 PostCondition: go to the related info for a patient<br />
 ##### Basic Flow: <br/>
@@ -285,10 +285,10 @@ _Exceptions_:<br/>
 
 ### Use Case 16 <br/>
 Name: careProviderAddPatients <br />
-User stories: 07.01.02<br/>
+User stories: 07.01.01<br/>
 Participating Actor: care provider <br />
 Goal: Add Patients to a care provider <br /> 
-Trigger: care provider logged in, click on add patient button<br />
+Trigger: care provider logged in and selects plus icon to add patient<br />
 PreCondition: care provider viewing list of their patients <br />
 PostCondition: patient added to care provider’s patients <br />
 
@@ -309,7 +309,7 @@ Name: careProviderAddComments <br/>
 User stories: 07.01.03<br/>
 Participating Actor: care provider <br/>
 Goal: Add comment to patients problems <br/>
-Trigger: add comment button <br/>
+Trigger: User selects plus icon on patient problem to add a comment <br/>
 PreCondition: Care provider selects patient problem <br/>
 PostCondition: Care provider comments on the problem <br/>
 
@@ -334,7 +334,7 @@ Name: getContactInfoByUsername <br />
 User stories: 03.03.01<br/>
 Participating Actor: Patient or Care Provider<br/>
 Goal: Display contact information for a specific username<br/>
-Trigger: User clicks a username <br/>
+Trigger: User selects a username <br/>
 PreCondition: There’s a username to be clicked on <br/>
 PostCondition: Contact information for that username is displayed <br/>
 #### Basic Flow: <br/>
@@ -345,9 +345,9 @@ PostCondition: Contact information for that username is displayed <br/>
 ### Use Case 19 <br/>
 Name: setNotificationFrequency <br/>
 User stories: 02.09.01<br/>
-Participating Actor: Patient <br/>
+Participating Actor: Patient<br/>
 Goal: in case they forget about taking photo, set a reminder <br/>
-Trigger: go to settings <br/>
+Trigger: Notification toggled in add comment or edit o <br/>
 PreCondition: get notification access <br/>
 PostCondition: notification shows up every certain days <br/>
 ##### Basic Flow: <br/>
@@ -361,7 +361,7 @@ Name: deleteProblem <br/>
 User stories: 01.04.01, 08.01.01 <br/>
 Participating Actor: patient <br/>
 Goal: Remove a problem <br/>
-Trigger: Viewing a problem’s record <br/>
+Trigger: User swipes right to delete or selects delete option in edit problem <br/>
 PreCondition: Record exists and click the delete button <br/>
 PostCondition: Problem and associated records get deleted <br/>
 ##### Basic Flow: <br/>
@@ -380,7 +380,7 @@ Name: editProblem <br/>
 User stories: 01.03.01, 08.01.01<br/>
 Participating Actor: patient <br/>
 Goal: Edit a problem <br/>
-Trigger: Viewing a problem’s record <br/>
+Trigger: User swipes left or selects edit problem icon <br/>
 PreCondition: Record exists and click the edit button <br/>
 PostCondition: Problem gets edited <br/>
 ##### Basic Flow: <br/>
@@ -402,7 +402,7 @@ Name: ViewPatientMap<br/>
 User stories: 10.02.01, 10.03.01<br/>
 Participating Actor: care provider<br/>
 Goal: view a map with marked locations of all records for a patient<br/>
-Trigger: user clicks patient map option in sidebar<br/>
+Trigger: User selects map icon option in the sidebar<br/>
 PreCondition: select specific patient,  open sidebar<br/>
 PostCondition: display a map with all the patient’s record’s locations<br/>
 ##### Basic Flow: <br/>
@@ -410,7 +410,6 @@ PostCondition: display a map with all the patient’s record’s locations<br/>
 2. System displays a map page with icons indicating the patient's record locations<br/>
 3. User clicks back button<br/>
 4. System returns home with that patient selected<br/>
-
 
 
 
