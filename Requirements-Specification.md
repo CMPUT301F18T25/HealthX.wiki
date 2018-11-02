@@ -12,15 +12,15 @@
 | PreCondition  | User inputs valid user id, email, phone_number, and type of user (Patient or Care Provider) and clicks create account button |
 | PostCondition  | On success, an account is created for user  |
 
-##### Basic flow: <br/>
+#### Basic flow: <br/>
 1. System displays text fields for user id, email, and phone number input from the user as well as a button to indicate the type of user account they are creating <br/>
 2. User enters information and selects create account button <br/>
 3. System creates user account and returns to login page <br/>
 
 #### Exceptions: <br/>
 3. If User enters an existing user id, email, and/or phone number or the information is in an invalid format such as no @ symbol in email, user id is less than 8 characters <br/>
-3.1. System displays a specific error <br/>
-3.2. System returns to step 1 <br/>
+ 3.1. System displays a specific error <br/>
+ 3.2. System returns to step 1 <br/>
 
 ### Use Case 2 <br/>
 
@@ -34,15 +34,15 @@
 | PreCondition  | User inputs account information associated with an existing account |
 | PostCondition  | On success, the user is logged into the app with the account information they entered   |
 
-##### Basic flow: <br/>
+#### Basic flow: <br/>
 1. System displays login page with text fields for login information <br/>
 2. User inputs login information into text fields and selects login <br/>
 3. System validates information and displays the main page of the user account <br/>
 
 #### Exceptions : <br/>
 3. If system finds no existing account with inputted information <br/>
-3.1. System displays an error <br/>
-3.2. System returns to step 1 <br/>
+ 3.1. System displays an error <br/>
+ 3.2. System returns to step 1 <br/>
 
 ### Use Case 3 <br/>
 
@@ -56,18 +56,18 @@
 | PreCondition  | User enters the title, date, and description of the problem and clicks create problem button |
 | PostCondition  | On success, go to problem page view with user’s added entry  |
 
-##### Basic flow: <br/>
+#### Basic flow: <br/>
 1. System displays text fields for problem title, date, and description <br/>
 2. User inputs problem information into text fields and selects create problem <br/>
 3. System returns user to problem page view and shows created problem in the list <br/>
 
 #### Exceptions : <br/>
 2. If User inputs title over 30 characters or task description over 300 characters
-2.1 System displays error and returns to step 1 <br/>
+ 2.1 System displays error and returns to step 1 <br/>
 3. If User leaves title blank <br/>
-3.1. System returns to step 1 <br/>
+ 3.1. System returns to step 1 <br/>
 3. If User adds problem while offline</br>
-3.2 System synchronizes the change when connectivity regained <br/>
+ 3.2 System synchronizes the change when connectivity regained <br/>
 
 
 ### Use Case 4 <br/>
@@ -82,14 +82,14 @@
 | PreCondition  | User enters selective information and clicks create record button  |
 | PostCondition  | On success, go to record page view with user’s added entry  |
 
-##### Basic flow: <br/>
+#### Basic flow: <br/>
 1. The system displays text fields for record title, comment as well as input fields for photos, geolocation, and body location <br/>
 2. User inputs record information into text fields and adds photos, geolocation, and body location if wanted and select create record <br/>
 3. System returns user to record page view and shows created record in the list with timestamp of when it was created <br/>
 
 #### Exceptions : <br/>
 3. If User adds record while offline <br/>
-3.2 System synchronizes the change when connectivity regained <br/>
+ 3.2 System synchronizes the change when connectivity regained <br/>
 
 ### Use Case 5 <br/>
 
@@ -103,7 +103,7 @@
 | PreCondition  | get the access for using camera and gallery  |
 | PostCondition  | open the camera, allow the user to take a photo, and save the photo  |
 
-##### Basic Flow:<br/>
+#### Basic Flow:<br/>
 1. User press the button for taking photo<br/>
 2. The application gets the permission of user’s camera and gallery<br/>
 3. User open the camera and take a photo<br/>
@@ -111,12 +111,12 @@
 
 #### Exceptions : <br/>
 2. Permission denied <br/>
-2.1 goes to 2<br/>
+ 2.1 goes to 2<br/>
 3. Photo size too large <br/>
-3.1 goes to 3<br/>
+ 3.1 goes to 3<br/>
 4. Over 10 photos limit saved <br/>
-4.1 system displays error <br/>
-4.2 system goes back to record page  <br /> 
+ 4.1 system displays error <br/>
+ 4.2 system goes back to record page  <br /> 
 
 ### Use Case 6 <br/>
 
@@ -130,7 +130,7 @@
 | PreCondition  | There exists a record such that it can be edited and the user swipes right  |
 | PostCondition  | The problem list is updated with selected problem deleted  |
 
-##### Basic Flow:<br/>
+#### Basic Flow:<br/>
 1. The user selects the delete option for an existing record<br/>
 2. The application prompts the user whether he really wants to delete it or not<br/>
 3. User confirms to delete<br/>
@@ -139,7 +139,7 @@
 
 #### Exceptions : <br/>
 4. If the user deletes the record offline <br/>
-4.1. The application synchronizes the change when connectivity regained
+ 4.1. The application synchronizes the change when connectivity regained
 
 
 ### Use Case 7
@@ -154,7 +154,7 @@
 | PreCondition  | There exists a record such that it can be edited and user swipes left  |
 | PostCondition  | Edited record is in the problem list |
 
-##### Basic Flow:<br/>
+#### Basic Flow:<br/>
 1. User select the edit option for an existing record<br/>
 2. The application shows the user interface for EditRecord<br/>
 3. User makes change to title/comment/date/geo-location/body location/photo<br/>
@@ -182,7 +182,7 @@ The application shows the updated record<br/>
 | PreCondition  | user is logged in  |
 | PostCondition  | user data updated and saved  |
 
-##### Basic Flow:
+#### Basic Flow:
 1. User clicks the edit button in his profile<br/>
 2. The app goes to the sign up UI filled with current user info<br/>
 3. User makes changes to his profile<br/>
@@ -206,13 +206,12 @@ The application shows the updated record<br/>
 | PreCondition  | user is viewing a specific record  |
 | PostCondition  |  slideshow of old photos is opened  |
 
-##### Basic Flow:<br/>
+#### Basic Flow:<br/>
 1. System shows all photos related to the medical problem <br/>
 2. When user clicks on a “View Slideshow button” a slideshow of photos appears ordered by date when the photos were taken <br/>
 #### Exceptions : <br/>
 2. The photo library is empty <br/>
-2.1. Slideshow button when clicked will produce an error message: <br/>
-”There are no photos” <br/>
+ 2.1. Slideshow button when clicked will produce an error message: ”There are no photos” <br/>
 
 ### Use Case 10
 
@@ -226,7 +225,7 @@ The application shows the updated record<br/>
 | PreCondition  | click on the cut-out-doll image   |
 | PostCondition  | pin the photo on the body location |
 
-##### Basic Flow: <br />
+#### Basic Flow: <br />
 1. The system displays the cut out doll view of the body  <br />
 2. The user selects the location where the record would be located <br />
 3. The record is updated with the body location  <br />
@@ -246,13 +245,13 @@ The application shows the updated record<br/>
 | PreCondition  | User knows what keywords they want to search for |
 | PostCondition  |  On success, list of problems and records containing user’s inputted keywords are displayed as entries in a list |
 
-##### Basic Flow: <br/>
+#### Basic Flow: <br/>
 1. System displays a text field for user to input keywords <br/>
 2. User enters keywords and clicks search icon or Enter <br/>
 3. Systems displays the results of the keyword search as a list <br/>
 #### Exceptions : <br/>
 3. No record matches the keyword <br/>
-3.1. User rerouted back to the search screen to search again <br/>
+ 3.1. User rerouted back to the search screen to search again <br/>
 
 ### Use Case 12 <br/>
 
@@ -266,13 +265,13 @@ The application shows the updated record<br/>
 | PreCondition  |User knows what keywords they want to search for and search is specified to Geolocation|
 | PostCondition  |On success, list of problems and records containing user’s inputted keywords and near the specified geolocation are displayed as entries in a list   |
 
-##### Basic Flow: <br/>
+#### Basic Flow: <br/>
 1. The system displays a text field for the user to input keywords <br/>
 2. The user specifies type of search as geolocation, enters keywords and clicks search icon or Enter <br/>
 3. Systems displays the results of the keyword search as a list with entries near the specified geolocation<br/>
 #### Exceptions : <br/>
 3. No record matches the keyword and/or no entry near the geolocation with those keywords found <br/>
-3.1. User rerouted back to the search screen to search again <br/>
+ 3.1. User rerouted back to the search screen to search again <br/>
 
 ### Use Case 13 <br/>
 
@@ -286,13 +285,13 @@ The application shows the updated record<br/>
 | PreCondition  | User knows what keywords they want to search for and search is specified to Body Location  |
 | PostCondition  | On success, list of problems and records containing user’s inputted keywords and near the specified body part location are displayed as entries in a list |
 
-##### Basic Flow: <br/>
+#### Basic Flow: <br/>
 1. System displays a text field for user to input keywords <br/>
 2. User specifies type of search as body part location, enters keywords and clicks search icon or Enter <br/>
 3. Systems displays the results of the keyword search as a list with entries near the specified body part location<br/>
 #### Exceptions : <br/>
 3. No record matches the keyword and/or no entry near the body location with those keywords found <br/>
-3.1. User rerouted back to the search screen to search again <br/>
+ 3.1. User rerouted back to the search screen to search again <br/>
 
 ### Use Case 14
 
@@ -306,14 +305,14 @@ The application shows the updated record<br/>
 | PreCondition  | Record is being created/edited  |
 | PostCondition  | Record has a location   |
  
-##### Basic Flow: <br />
+#### Basic Flow: <br />
 1.The system displays a Textfield as well as a map view  <br />
 2.The user selects the location on the map or enters coordinates <br />
 3.The record is updated with the location  <br/>
 4. The system returns back to the previous page <br />
 #### Exceptions : <br/>
 2. The user wants to select a location that doesn’t exist<br/>
-2.1. The system responds with an error message and prompting the user to find another location for the record  <br/>
+ 2.1. The system responds with an error message and prompting the user to find another location for the record <br/>
 
 ### Use Case 15 <br/>
 
@@ -327,7 +326,7 @@ The application shows the updated record<br/>
 | PreCondition  | care provider has a patient  |
 | PostCondition  | go to the related info for a patient |
 
-##### Basic Flow: <br/>
+#### Basic Flow: <br/>
 1. The System displays a search field and a listview of all the patients that are registered to the user.<br/>
 2. The user either searches the patient by name  or selects from the list<br/>
 3. The system displays all the problems history of the selected patient<br/>
@@ -335,7 +334,7 @@ The application shows the updated record<br/>
 5. The system displays the details of the patient’s problem <br/>
 #### Exceptions : <br/>
 2. The User searches a name that is not registered in the database. <br/>
-2.1. The System displays a “no results found” message. <br/>
+ 2.1. The System displays a “no results found” message. <br/>
 
 ### Use Case 16 <br/>
 
@@ -349,7 +348,7 @@ The application shows the updated record<br/>
 | PreCondition  | care provider viewing list of their patients  |
 | PostCondition  | patient added to care provider’s patients  |
 
-##### Basic Flow: <br/>
+#### Basic Flow: <br/>
 1. The user clicks on the add button <br/>
 2. The System opens new page and displays text fields for the user to fill <br/>
 3. The User fill the mandatory text fields with patient information and clicks the save icon.<br />
@@ -357,8 +356,8 @@ The application shows the updated record<br/>
 5. The system returns back to the previous page <br />
 #### Exceptions : <br/>
 3. The User doesn’t enter the mandatory information or the patient is already registered. <br/>
-3.1 The system displays a message to enter the information and highlights the text field. <br/>
-3.2 The system displays a message stating the patients is already registered. <br/>
+ 3.1 The system displays a message to enter the information and highlights the text field. <br/>
+ 3.2 The system displays a message stating the patients is already registered. <br/>
 	
 
 ### Use Case 17
@@ -373,7 +372,7 @@ The application shows the updated record<br/>
 | PreCondition  | Care provider selects patient problem  |
 | PostCondition  | Care provider comments on the problem   |
 
-##### Basic Flow: <br/>
+#### Basic Flow: <br/>
 1. The System displays a search field and a listview of all the patients that are registered  to the user.<br/>
 2. The user either searches the patient by name  or selects from the list<br/>
 3. The system displays all the problems history of the selected patient<br/>
@@ -384,9 +383,9 @@ The application shows the updated record<br/>
 9. The system updates the database with the new record and timestamp and returns to the previous page. <br/>
 #### Exceptions : <br/>
 2. The User searches a name that is not registered in the database. <br/>
-2.1. The System displays a “no results found” message. <br/>
+ 2.1. The System displays a “no results found” message. <br/>
 7. The user submits an empty Title field.<br/>
-7.1 The system displays a message to enter the information and highlights the required text field.<br/>
+ 7.1 The system displays a message to enter the information and highlights the required text field.<br/>
 
 ### Use Case 18 <br/>
 
@@ -418,7 +417,7 @@ The application shows the updated record<br/>
 | PreCondition  | get notification access  |
 | PostCondition  | notification shows up every certain days   |
 
-##### Basic Flow: <br/>
+#### Basic Flow: <br/>
 1. The patient starts at setting page <br/>
 2. The patient click Reminder frequency setting <br/>
 3. The patient chooses frequency of notifications. <br/>
@@ -436,7 +435,7 @@ The application shows the updated record<br/>
 | PreCondition  | Record exists and clicks the delete button  |
 | PostCondition  | Problem and associated records get deleted   |
 
-##### Basic Flow: <br/>
+#### Basic Flow: <br/>
 1. The patent clicks on a problem from the main menu.<br/>
 2. The problem and its records show up. <br/>
 3. The user clicks on delete problem at bottom of page. <br/>
@@ -446,7 +445,7 @@ The application shows the updated record<br/>
 
 #### Exceptions : <br/>
 3. If User deletes problem while offline <br/>
-3.2. The system synchronizes the change when connectivity regained </br>
+ 3.2. The system synchronizes the change when connectivity regained </br>
 
 ### Use Case 21 <br/>
 
@@ -460,7 +459,7 @@ The application shows the updated record<br/>
 | PreCondition  | Record exists and clicks the edit button |
 | PostCondition  | Problem gets edited  |
 
-##### Basic Flow: <br/>
+#### Basic Flow: <br/>
 1. The user clicks on the Edit button from the swipe control on the record list <br/>
 2. The system displays a the record page with editable fields<br/>
 3. User edits the fields they want to update<br/>
@@ -469,7 +468,7 @@ The application shows the updated record<br/>
 
 #### Exceptions : <br/>
 4. If User edits a problem while offline <br/>
-4.1 System synchronizes the change when connectivity regained <br/>
+ 4.1 System synchronizes the change when connectivity regained <br/>
 
 ### Use Case 22<br/>
 
@@ -483,7 +482,7 @@ The application shows the updated record<br/>
 | PreCondition  | select specific patient,  open sidebar  |
 | PostCondition  |  display a map with all the patient’s record’s locations  |
 
-##### Basic Flow: <br/>
+#### Basic Flow: <br/>
 1. User opens sidebar with a patient selected, and clicks view map button<br/>
 2. System displays a map page with icons indicating the patient's record locations<br/>
 3. User clicks back button<br/>
@@ -520,7 +519,7 @@ The application shows the updated record<br/>
 
 #### Exceptions : <br/>
 2. The care provider has no patients assigned <br/> 
-2.1 They system displays an empty list <br/>
+ 2.1 They system displays an empty list <br/>
 
 ### Use Case  <br/>
 
@@ -541,9 +540,9 @@ The application shows the updated record<br/>
 
 #### Exceptions : <br/>
 1. There is no record assigned <br/> 
-1.1. The system displays a message that states there are no records <br/>
+ 1.1. The system displays a message that states there are no records <br/>
 2. The record info has no photo attached to it <br/>
-2.1 The system just displays the record info without a photo <br/>
+ 2.1 The system just displays the record info without a photo <br/>
 
 
 ### Use Case  <br/>
@@ -566,9 +565,9 @@ The application shows the updated record<br/>
 
 ### Exception : <br/>
 1.There is no record <br/> 
-1.1. The user selects or creates a record<br/>
+ 1.1. The user selects or creates a record<br/>
 3.Unable to upload a photo because of size <br/>
-3.1 User chooses another photo to upload again <br/>
+ 3.1 User chooses another photo to upload again <br/>
 
 ### Use Case  <br/>
 
@@ -589,7 +588,7 @@ The application shows the updated record<br/>
 
 #### Exception : <br/>
 1. There is no record <br/> 
- 1.1) The system displays a message that states "there is no record"<br/>
+ 1.1 The system displays a message that states "there is no record"<br/>
 
 
 
