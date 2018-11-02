@@ -1,5 +1,7 @@
 # USE CASES
 
+### Use Case 1 <br/>
+
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | Content Cell  |
@@ -9,8 +11,6 @@
 | Trigger  | Content Cell  |
 | PreCondition  | Content Cell  |
 | PostCondition  | Content Cell  |
-
-### Use Case 1 <br/>
 Name: signUp <br/>
 User stories: US 03.01.01, US 03.01.02, 03.01.03<br/>
 Participating actor: Patient or Care Provider <br/>
@@ -27,6 +27,8 @@ _Exceptions_: <br/>
 3.1. System displays a specific error <br/>
 3.2. System returns to step 1 <br/>
 
+### Use Case 2 <br/>
+
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | Content Cell  |
@@ -37,7 +39,6 @@ _Exceptions_: <br/>
 | PreCondition  | Content Cell  |
 | PostCondition  | Content Cell  |
 
-### Use Case 2 <br/>
 User stories: US 01.02.01<br/>
 Name: login <br/>
 Participating actor:  Patient or Care Provider <br/>
@@ -54,6 +55,8 @@ _Exceptions_: <br/>
 3.1. System displays an error <br/>
 3.2. System returns to step 1 <br/>
 
+### Use Case 3 <br/>
+
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | Content Cell  |
@@ -64,7 +67,6 @@ _Exceptions_: <br/>
 | PreCondition  | Content Cell  |
 | PostCondition  | Content Cell  |
 
-### Use Case 3 <br/>
 User stories: 01.01.01, 01.01.02, 01.01.03, 08.01.01<br/>
 Name: addProblem <br/>
 Participating actor: Patient <br/>
@@ -86,6 +88,17 @@ _Exceptions_: <br/>
 
 
 ### Use Case 4 <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 User stories:US 01.05.01, 02.02.01, 02.03.01, 02.04.01, 02.05.01, 02.06.01, 02.08.01, 0.8.01.01<br/>
 Name: addRecord <br/>
 Participating Actor: Patient<br/>
@@ -102,6 +115,17 @@ _Exceptions_: <br/>
 3.2 System synchronizes the change when connectivity regained <br/>
 
 ### Use Case <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 User story: 02.01.01 <br/>
 Name: ViewRecord <br/>
 Participating Actor: patient and care provider <br/>
