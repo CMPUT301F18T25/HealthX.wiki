@@ -57,7 +57,7 @@ _Exceptions_: <br/>
 
 
 ### Use Case 4 <br/>
-User stories: 02.02.01, 02.03.01, 02.04.01, 02.05.01, 02.06.01, 02.08.01, 0.8.01.01<br/>
+User stories:US 01.05.01, 02.02.01, 02.03.01, 02.04.01, 02.05.01, 02.06.01, 02.08.01, 0.8.01.01<br/>
 Name: addRecord <br/>
 Participating Actor: Patient<br/>
 Goal: Create a new record for an existing problem<br/>
