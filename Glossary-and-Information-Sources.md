@@ -31,19 +31,28 @@ The isolated testing of each logical path of a specific implementation element o
 
 # Competitive Software
 * [CatchMyPain](https://play.google.com/store/apps/details?id=com.sanovation.catchmypain.pro). </br>
-Patients can record and score their symptoms. They can also connect with other patients suffering the same </br>
+Patients can record and score their symptoms in written format. They can also connect with other patients suffering the same </br>
 symptoms. This app costs $5.99 on Google Play.</br>
+    * Our app does not allow patients to connect with one another. However, our app allows users to keep photo </br>
+records of symptoms in addition to written comments. In addition, our app is free.</br>
 
-* [Doctor On Demand](https://play.google.com/store/apps/details?id=com.doctorondemand.android.patient&hl=en_CA). Allows patients to connect to care providers via video chat over the internet 24/7. Users can also request medication delivery, and schedule appointments in person. This app is free.
+* [Doctor On Demand](https://play.google.com/store/apps/details?id=com.doctorondemand.android.patient&hl=en_CA). Allows patients to connect to care providers via video chat over the internet 24/7. Users can also request </br>
+medication delivery, and schedule appointments in person. This app is free.</br>
+    * Our app does not allow patients to connect via video chat, but care providers can have access to their </br>
+patients' records.
 
 * [Symple](https://itunes.apple.com/us/app/symple-symptom-tracker/id479818115?mt=8). Allows users to track </br>
 physical symptoms in the form of bar charts. Allows patients to export their data to .csv format. Free on </br>
 the apple store.</br>
+    * Our app does not use charts to represent records, but allows users to keep photo records of symptoms in </br>
+addition to written comments. Our app also allows users to share their problems with their care providers.</br>
 
 * [TroveSkin](https://play.google.com/store/apps/details?id=com.trove). Allows users to take selfies and </br>
-automatically assess their skin health. Allows comparisons over time and gives tips to improve skincare.
-This</br>
-app is free.</br>
+automatically assess their skin health. Allows comparisons over time and gives tips to improve skincare.</br>
+This app is free.</br>
+    * Our app does not perform automatic analysis, but does allow users to record photos of other body parts </br>
+besides the face. Moreover, our app lets users add written comments, and share their problems with care </br>
+providers.</br>
 
 # References
 1. Glossary of Software Engineering Terms, Version 1.0d. 2006. Digital Publications LLC. http://www.shellmethod.com/refs/seglossary.pdf
