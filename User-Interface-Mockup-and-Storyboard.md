@@ -1,6 +1,7 @@
+
 Storyboard: [Storyboard](https://github.com/CMPUT301F18T25/HealthX/blob/master/storyboard.pdf) <br/>
 MainUIs: [MainUIs](https://github.com/CMPUT301F18T25/HealthX/blob/master/MainUIs.pdf)<br/>
-
+<img src="https://image.ibb.co/mvFqF0/New-Mockup-1.png" width="100%" height="100%" hspace="20"/><br/>
 ## Main User Interfaces<br/>
 #### *Splash Screen*<br/>
 ###### elements: logo<br/>
