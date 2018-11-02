@@ -91,21 +91,14 @@ _Exceptions_: <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | AddPhotoForRecord  |
+| User Stories  | 09.01.01, 09.01.02, 09.03.01  |
+| Participating Actor(s)  | Patient   |
+| Goal  | add a photo for a record |
+| Trigger  | user selects camera icon to access the camera and takes a picture  |
+| PreCondition  | get the access for using camera and gallery  |
+| PostCondition  | open the camera, allow the user to take a photo, and save the photo  |
 
-Name: AddPhotoForRecord <br/>
-User stories: 09.01.01, 09.01.02, 09.03.01<br/>
-Participating Actor: patient <br/>
-Goal: add a photo for a record<br/>
-Trigger: user selects camera icon to access camera and takes a picture <br/>
-PreCondition: get the access for using camera and gallery <br/>
-PostCondition: open the camera, allow user to take a photo, and save the photo <br/>
 ##### Basic Flow:<br/>
 1. User press the button for taking photo<br/>
 2. The application gets the permission of user’s camera and gallery<br/>
@@ -124,28 +117,22 @@ _Exceptions_:<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
+| Name  | deleteRecordFromProblemList  |
 | User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Participating Actor(s)  | Patient |
+| Goal  | Deletes a new record in the existing problem   |
+| Trigger  | Swipe right on record (to delete)  |
+| PreCondition  | There exists a record such that it can be edited and the user swipes right  |
+| PostCondition  | The problem list is updated with selected problem deleted  |
 
-Name: deleteRecordFromProblemList <br />
-Participating Actor: patient <br /> 
-Goal: Deletes a new record in the existing problem <br /> 
-Trigger: Swipe right on record (to delete) <br />
-PreCondition: there exists a record such that it can be edited and the user swipes right <br />
-PostCondition: the problem list is updated with selected problem deleted <br />
 ##### Basic Flow:<br/>
-1. User select the delete option for an existing record<br/>
+1. The user selects the delete option for an existing record<br/>
 2. The application prompts the user whether he really wants to delete it or not<br/>
 3. User confirms to delete<br/>
 4. The application updates the database<br/>
 5. The application shows the updated list of records<br/>
 _Exceptions_: <br/>
-4. If user deletes the record offline <br/>
+4. If the user deletes the record offline <br/>
 4.1. The application synchronizes the change when connectivity regained
 
 
