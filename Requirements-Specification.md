@@ -273,21 +273,14 @@ _Exceptions_: <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | earchByBodyLocation  |
+| User Stories  | 04.03.01  |
+| Participating Actor(s)  | Patient  |
+| Goal  | User finds entries containing specified keywords and near the specified body part location |
+| Trigger  | User inputs body part location and keywords into search bars and selects search  |
+| PreCondition  | User knows what keywords they want to search for and search is specified to Body Location  |
+| PostCondition  | On success, list of problems and records containing user’s inputted keywords and near the specified body part location are displayed as entries in a list |
 
-Name: searchByBodyLocation <br />
-User stories: 04.03.01<br/>
-Participating Actor: Patient <br />
-Goal: User finds entries containing specified keywords and near the specified body part location <br/>
-Trigger: User inputs body part location and keywords into search bars and selects search <br />
-PreCondition: User knows what keywords they want to search for and search is specified to Body Location <br /> 
-PostCondition: On success, list of problems and records containing user’s inputted keywords and near the specified body part location are displayed as entries in a list <br />
 ##### Basic Flow: <br/>
 1. System displays a text field for user to input keywords <br/>
 2. User specifies type of search as body part location, enters keywords and clicks search icon or Enter <br/>
@@ -300,50 +293,35 @@ _Exceptions_: <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
-
-Name: AddGeoLocationForRecord <br />
-User stories: 10.01.01<br/>
-Participating Actor:  Patient <br />
-Goal: Add current location using google maps API for where you recorded that record <br />
-Trigger: Toggle on “add location” when adding a new record <br />
-PreCondition: Record is being created/edited <br />
-PostCondition: Record has a location <br /> 
-
+| Name  | AddGeoLocationForRecord  |
+| User Stories  | 10.01.01  |
+| Participating Actor(s)  |  Patient |
+| Goal  | Add current location using google maps API for where you recorded that record  |
+| Trigger  | Toggle on “add location” when adding a new record |
+| PreCondition  | Record is being created/edited  |
+| PostCondition  | Record has a location   |
+ 
 ##### Basic Flow: <br />
 1.The system displays a Textfield as well as a map view  <br />
 2.The user selects the location on the map or enters coordinates <br />
 3.The record is updated with the location  <br/>
 4. The system returns back to the previous page <br />
 _Exceptions_: <br/>
-	2. The user wants to select a location that doesn’t exist<br/>
+2. The user wants to select a location that doesn’t exist<br/>
 2.1. The system responds with an error message and prompting the user to find another location for the record  <br/>
 
 ### Use Case 15 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | careProviderNavigateAPatientProblemOrRecord |
+| User Stories  | 07.01.02  |
+| Participating Actor(s)  | Care Provider  |
+| Goal  | see all the problems for a patient  |
+| Trigger  | care provider logged in and selects a specific patient (and problem) |
+| PreCondition  | care provider has a patient  |
+| PostCondition  | go to the related info for a patient |
 
-Name: careProviderNavigateAPatientProblemOrRecord<br />
-User stories: 07.01.02<br/>
-Participating Actor: Care Provider <br /> 
-Goal: see all the problems for a patient<br />
-Trigger: care provider logged in and selects a specific patient (and problem)<br />
-PreCondition: care provider has a patient<br />
-PostCondition: go to the related info for a patient<br />
 ##### Basic Flow: <br/>
 1. The System displays a search field and a listview of all the patients that are registered to the user.<br/>
 2. The user either searches the patient by name  or selects from the list<br/>
@@ -358,21 +336,13 @@ _Exceptions_:<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
-
-Name: careProviderAddPatients <br />
-User stories: 07.01.01<br/>
-Participating Actor: care provider <br />
-Goal: Add Patients to a care provider <br /> 
-Trigger: care provider logged in and selects plus icon to add patient<br />
-PreCondition: care provider viewing list of their patients <br />
-PostCondition: patient added to care provider’s patients <br />
+| Name  | careProviderAddPatients  |
+| User Stories  | 07.01.01  |
+| Participating Actor(s)  | care provider  |
+| Goal  | Add Patients to a care provider  |
+| Trigger  | care provider logged in and selects plus icon to add patient  |
+| PreCondition  | care provider viewing list of their patients  |
+| PostCondition  | patient added to care provider’s patients  |
 
 ##### Basic Flow: <br/>
 1. The user clicks on the add button <br/>
@@ -390,21 +360,13 @@ _Exceptions_:<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
-
-Name: careProviderAddComments <br/>
-User stories: 07.01.03<br/>
-Participating Actor: care provider <br/>
-Goal: Add comment to patients problems <br/>
-Trigger: User selects plus icon on patient problem to add a comment <br/>
-PreCondition: Care provider selects patient problem <br/>
-PostCondition: Care provider comments on the problem <br/>
+| Name  | careProviderAddComments  |
+| User Stories  |  07.01.03 |
+| Participating Actor(s)  | care provider  |
+| Goal  | Add comment to patients problems  |
+| Trigger  | User selects plus icon on patient problem to add a comment  |
+| PreCondition  | Care provider selects patient problem  |
+| PostCondition  | Care provider comments on the problem   |
 
 ##### Basic Flow: <br/>
 1. The System displays a search field and a listview of all the patients that are registered  to the user.<br/>
@@ -426,21 +388,15 @@ _Exceptions_:<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | getContactInfoByUsername  |
+| User Stories  | 03.03.01  |
+| Participating Actor(s)  | Patient or Care Provider  |
+| Goal  | Display contact information for a specific username |
+| Trigger  | User selects a username |
+| PreCondition  | There’s a username to be clicked on  |
+| PostCondition  |Contact information for that username is displayed  |
 
-Name: getContactInfoByUsername <br /> 
-User stories: 03.03.01<br/>
-Participating Actor: Patient or Care Provider<br/>
-Goal: Display contact information for a specific username<br/>
-Trigger: User selects a username <br/>
-PreCondition: There’s a username to be clicked on <br/>
-PostCondition: Contact information for that username is displayed <br/>
+
 #### Basic Flow: <br/>
 1. When the app starts, the system displays all the problems or patients listed. <br/>
 2. The user click on the problem or the patients from the list.  <br/>
@@ -450,21 +406,14 @@ PostCondition: Contact information for that username is displayed <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | setNotificationFrequency   |
+| User Stories  | 02.09.01  |
+| Participating Actor(s)  | Patient  |
+| Goal  | in case they forget about taking a photo, set a reminder  |
+| Trigger  | Notification toggled in add comment or edit |
+| PreCondition  | get notification access  |
+| PostCondition  | notification shows up every certain days   |
 
-Name: setNotificationFrequency <br/>
-User stories: 02.09.01<br/>
-Participating Actor: Patient<br/>
-Goal: in case they forget about taking photo, set a reminder <br/>
-Trigger: Notification toggled in add comment or edit o <br/>
-PreCondition: get notification access <br/>
-PostCondition: notification shows up every certain days <br/>
 ##### Basic Flow: <br/>
 1. The patient starts at setting page <br/>
 2. The patient click Reminder frequency setting <br/>
@@ -475,21 +424,14 @@ PostCondition: notification shows up every certain days <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | deleteProblem |
+| User Stories  | 01.04.01, 08.01.01  |
+| Participating Actor(s)  | patient  |
+| Goal  | Remove a problem  |
+| Trigger  | User swipes right to delete or selects delete option in edit problem  |
+| PreCondition  | Record exists and clicks the delete button  |
+| PostCondition  | Problem and associated records get deleted   |
 
-Name: deleteProblem <br/>
-User stories: 01.04.01, 08.01.01 <br/>
-Participating Actor: patient <br/>
-Goal: Remove a problem <br/>
-Trigger: User swipes right to delete or selects delete option in edit problem <br/>
-PreCondition: Record exists and click the delete button <br/>
-PostCondition: Problem and associated records get deleted <br/>
 ##### Basic Flow: <br/>
 1. The patent clicks on a problem from the main menu.<br/>
 2. The problem and its records show up. <br/>
@@ -505,31 +447,20 @@ _Exceptions_: <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | editProblem  |
+| User Stories  | 01.03.01, 08.01.01  |
+| Participating Actor(s)  | Patient |
+| Goal  | Edit a problem  |
+| Trigger  | User swipes left or selects edit problem icon  |
+| PreCondition  | Record exists and clicks the edit button |
+| PostCondition  | Problem gets edited  |
 
-Name: editProblem <br/>
-User stories: 01.03.01, 08.01.01<br/>
-Participating Actor: patient <br/>
-Goal: Edit a problem <br/>
-Trigger: User swipes left or selects edit problem icon <br/>
-PreCondition: Record exists and click the edit button <br/>
-PostCondition: Problem gets edited <br/>
 ##### Basic Flow: <br/>
 1. The user clicks on the Edit button from the swipe control on the record list <br/>
 2. The system displays a the record page with editable fields<br/>
 3. User edits the fields they want to update<br/>
-4. 
-User clicks save button<br/>
-System updates the record and returns home<br/>
-5.
-User clicks back button<br/>
-System returns home<br/>
+4. User clicks save button<br/>
+5. System updates the record <br/>
 _Exceptions_: <br/>
 4. If User edits a problem while offline <br/>
 4.1 System synchronizes the change when connectivity regained <br/>
@@ -538,21 +469,14 @@ _Exceptions_: <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | ViewPatientMap  |
+| User Stories  | 10.02.01, 10.03.01  |
+| Participating Actor(s)  | Care provider  |
+| Goal  | view a map with marked locations of all records for a patient |
+| Trigger  | User selects map icon option in the sidebar  |
+| PreCondition  | select specific patient,  open sidebar  |
+| PostCondition  |  display a map with all the patient’s record’s locations  |
 
-Name: ViewPatientMap<br/>
-User stories: 10.02.01, 10.03.01<br/>
-Participating Actor: care provider<br/>
-Goal: view a map with marked locations of all records for a patient<br/>
-Trigger: User selects map icon option in the sidebar<br/>
-PreCondition: select specific patient,  open sidebar<br/>
-PostCondition: display a map with all the patient’s record’s locations<br/>
 ##### Basic Flow: <br/>
 1. User opens sidebar with a patient selected, and clicks view map button<br/>
 2. System displays a map page with icons indicating the patient's record locations<br/>
@@ -563,41 +487,26 @@ PostCondition: display a map with all the patient’s record’s locations<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
-
-User story: 02.01.01 <br/>
-Name: ViewRecord <br/>
-Participating Actor: patient and care provider <br/>
-Goal: View records for a given problem <br/>
-Trigger: The user selects a problem from the list <br/>
-PreCondition : There are problems with records for the user to select <br/>
-PostCondition : The user is able to successfully view the records <br/>
+| Name  | ViewRecord  |
+| User Stories  | 02.01.01  |
+| Participating Actor(s)  | Patient and Care provider |
+| Goal  | View records for a given problem |
+| Trigger  | The user selects a problem from the list |
+| PreCondition  | There are problems with records for the user to select  |
+| PostCondition  | The user is able to successfully view the records  |
 
 ### Use Case  <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | View Patient  |
+| User Stories  | 06.01.01  |
+| Participating Actor(s)  | Care Provider  |
+| Goal  | The care provider should be able to view the list of patients |
+| Trigger  | The care provider wants to view patients  |
+| PreCondition  | The app opens up displaying the patient list  |
+| PostCondition  | The care provider successfully views the patient   |
 
-Name: View Patient <br/>
-User stories: 06.01.01<br/>
-Participating Actor: Care Provider<br/>
-Goal: The care provider should be able to view the list of patients <br/>
-Trigger: The care provider wants to view patients<br/>
-PreCondition: The app opens up displaying the patient list <br/>
-PostCondition:The care provider successfully views the patient <br/>
 #### Basic Flow: <br/>
 1. The care provider logs in <br/>
 2. The system displays a list of patient assigned to the care provider <br/>
@@ -611,21 +520,14 @@ PostCondition:The care provider successfully views the patient <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | View Photograph  |
+| User Stories  | US 09.02.01   |
+| Participating Actor(s)  |  Care Provider or Patient  |
+| Goal  | To view any attached photographs for a record  |
+| Trigger  | The care provider selects the record of the patient  |
+| PreCondition  | There should be a record associated with the patient problem   |
+| PostCondition  | The care provider successfully views the photograph |
 
-Name: View Photograph <br/>
-User stories: US 09.02.01 <br/>
-Participating Actor: Care Provider or Patient<br/>
-Goal:To view any attached photographs for a record <br/>
-Trigger:The care provider selects the record of the patient <br/>
-PreCondition:There should be a record associated with the patient problem <br/>
-PostCondition: The care provider successfully views the photograph <br/>
 #### Basic Flow: <br/>
 1. The care provider selects the record of the patient <br/>
 2. The system displays record info <br/>
@@ -638,27 +540,18 @@ PostCondition: The care provider successfully views the photograph <br/>
 2.1 The system just displays the record info without a photo <br/>
 
 
-
-
 ### Use Case  <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | Upload Photo  |
+| User Stories  | US 11.01.01  |
+| Participating Actor(s)  | Patient |
+| Goal  | To be able to upload front and back body-location photos to indicate location |
+| Trigger  | The user creates or selects the record to which the photos should be added to  |
+| PreCondition  | There should be a record or the user should create a new record |
+| PostCondition  |  The user has been able to upload front and back body-location photos. |
 
-Name: Upload Photo<br/>
-User stories: US 11.01.01 <br/>
-Participating Actor: Patient <br/>
-Goal:To be able to upload front and back body-location photos to indicate location <br/>
-Trigger:The user creates or selects the record to which the photos should be added to <br/>
-PreCondition:There should be a record or the user should create a new record<br/>
-PostCondition: The user has been able to upload front and back body-location photos. <br/>
 #### Basic Flow: <br/>
 1. The user chooses a record. <br/>
 2. The system displays record info <br/>
@@ -671,28 +564,18 @@ PostCondition: The user has been able to upload front and back body-location pho
 3.Unable to upload a photo because of size <br/>
 3.1 User chooses another photo to upload again <br/>
 
-
-
-
 ### Use Case  <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | ViewBodyLocationPoint  |
+| User Stories  | US 11.04.01 |
+| Participating Actor(s)  | Patient  |
+| Goal  | To show the patient the part of the body they want  |
+| Trigger  | The patient wants to view a specific location on their body   |
+| PreCondition  |There should be a clear indicator of a point |
+| PostCondition  | The user successfully views the part of the body location|
 
-Name: ViewBodyLocationPoint<br/>
-User stories: US 11.04.01 <br/>
-Participating Actor: Patient <br/>
-Goal:To show the patient the part of the body they want <br/>
-Trigger:The patient wants to view a specific location on their body <br/>
-PreCondition: There should be a clear indicator of a point <br/>
-PostCondition: The user successfully views the part of the body location <br/>
 #### Basic Flow: <br/>
 1. The users selects the record <br/>
 2. The system displays the body location with a point on the body<br/>
