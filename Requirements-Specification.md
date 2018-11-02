@@ -28,6 +28,15 @@ _Exceptions_: <br/>
 3.2. System returns to step 1 <br/>
 
 
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
 ### Use Case 2 <br/>
 User stories: US 01.02.01<br/>
 Name: login <br/>
@@ -44,6 +53,17 @@ _Exceptions_: <br/>
 3. If system finds no existing account with inputted information <br/>
 3.1. System displays an error <br/>
 3.2. System returns to step 1 <br/>
+
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
 
 ### Use Case 3 <br/>
 User stories: 01.01.01, 01.01.02, 01.01.03, 08.01.01<br/>
@@ -420,6 +440,5 @@ PostCondition: display a map with all the patient’s record’s locations<br/>
 2. System displays a map page with icons indicating the patient's record locations<br/>
 3. User clicks back button<br/>
 4. System returns home with that patient selected<br/>
-
 
 
