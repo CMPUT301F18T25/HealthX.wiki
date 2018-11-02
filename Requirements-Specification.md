@@ -1,5 +1,5 @@
 # USE CASES
-<br/>
+
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | Content Cell  |
@@ -26,7 +26,7 @@ _Exceptions_: <br/>
 3. If User enters an existing user id, email, and/or phone number or the information is in an invalid format such as no @ symbol in email, user id is less than 8 characters <br/>
 3.1. System displays a specific error <br/>
 3.2. System returns to step 1 <br/>
-<br/>
+
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | Content Cell  |
@@ -53,7 +53,7 @@ _Exceptions_: <br/>
 3. If system finds no existing account with inputted information <br/>
 3.1. System displays an error <br/>
 3.2. System returns to step 1 <br/>
-<br/>
+
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | Content Cell  |
