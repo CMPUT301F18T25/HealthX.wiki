@@ -16,7 +16,8 @@
 1. System displays text fields for user id, email, and phone number input from the user as well as a button to indicate the type of user account they are creating <br/>
 2. User enters information and selects create account button <br/>
 3. System creates user account and returns to login page <br/>
-_Exceptions_: <br/>
+
+#### Exceptions: <br/>
 3. If User enters an existing user id, email, and/or phone number or the information is in an invalid format such as no @ symbol in email, user id is less than 8 characters <br/>
 3.1. System displays a specific error <br/>
 3.2. System returns to step 1 <br/>
@@ -37,7 +38,8 @@ _Exceptions_: <br/>
 1. System displays login page with text fields for login information <br/>
 2. User inputs login information into text fields and selects login <br/>
 3. System validates information and displays the main page of the user account <br/>
-_Exceptions_: <br/>
+
+####Exceptions : <br/>
 3. If system finds no existing account with inputted information <br/>
 3.1. System displays an error <br/>
 3.2. System returns to step 1 <br/>
@@ -58,7 +60,8 @@ _Exceptions_: <br/>
 1. System displays text fields for problem title, date, and description <br/>
 2. User inputs problem information into text fields and selects create problem <br/>
 3. System returns user to problem page view and shows created problem in the list <br/>
-_Exceptions_: <br/>
+
+####Exceptions : <br/>
 2. If User inputs title over 30 characters or task description over 300 characters
 2.1 System displays error and returns to step 1 <br/>
 3. If User leaves title blank <br/>
@@ -80,10 +83,11 @@ _Exceptions_: <br/>
 | PostCondition  | On success, go to record page view with user’s added entry  |
 
 ##### Basic flow: <br/>
-1. System displays text fields for record title, comment as well as input fields for photos, geolocation, and body location <br/>
-2. User inputs record information into text fields and adds photos, geolocation, and body location if wanted and selects create record <br/>
+1. The system displays text fields for record title, comment as well as input fields for photos, geolocation, and body location <br/>
+2. User inputs record information into text fields and adds photos, geolocation, and body location if wanted and select create record <br/>
 3. System returns user to record page view and shows created record in the list with timestamp of when it was created <br/>
-_Exceptions_: <br/>
+
+####Exceptions : <br/>
 3. If User adds record while offline <br/>
 3.2 System synchronizes the change when connectivity regained <br/>
 
@@ -104,7 +108,8 @@ _Exceptions_: <br/>
 2. The application gets the permission of user’s camera and gallery<br/>
 3. User open the camera and take a photo<br/>
 4. System save the photo to the current record<br/>
-_Exceptions_:<br/>
+
+####Exceptions : <br/>
 2. Permission denied <br/>
 2.1 goes to 2<br/>
 3. Photo size too large <br/>
@@ -131,7 +136,8 @@ _Exceptions_:<br/>
 3. User confirms to delete<br/>
 4. The application updates the database<br/>
 5. The application shows the updated list of records<br/>
-_Exceptions_: <br/>
+
+####Exceptions : <br/>
 4. If the user deletes the record offline <br/>
 4.1. The application synchronizes the change when connectivity regained
 
@@ -155,7 +161,8 @@ _Exceptions_: <br/>
 4. User presses the save button<br/>
 5. The application updates the database<br/>
 The application shows the updated record<br/>
-_Exceptions_:<br/>
+
+####Exceptions : <br/>
 3.1 TextTooLong<br/>
  3.1.1 the application shows the toast message indicating the new title or comment is too long<br/>
 3.2 PhotoSizeTooLarge<br/>
@@ -182,10 +189,10 @@ _Exceptions_:<br/>
 4. User clicks the save button<br/>
 5. The app updates the database <br/>
 6. The app shows the updated user profile<br/>
-	_Exceptions_:<br/>
-		3. TextInvalid<br/>
-			3.1 user id exists, Name/Email/PhoneNumber contains inappropriate characters<br/>
-			3.1.1 the app shows the toast message indicating which component is invalid<br/>
+####Exceptions : <br/>
+3. TextInvalid<br/>
+ 3.1 user id exists, Name/Email/PhoneNumber contains inappropriate characters<br/>
+ 3.1.1 the app shows the toast message indicating which component is invalid<br/>
 
 ### Use Case 9
 
@@ -581,7 +588,7 @@ _Exceptions_: <br/>
 2. The system displays the body location with a point on the body<br/>
 
 
-### Exception : <br/>
+#### Exception : <br/>
 1. There is no record <br/> 
  1.1) The system displays a message that states "there is no record"<br/>
 
