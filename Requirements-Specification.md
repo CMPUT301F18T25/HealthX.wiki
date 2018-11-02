@@ -5,7 +5,7 @@
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | Content Cell  |
-| User Stories  | Content Cell  |
+| User Stories  |  US 03.01.01, US 03.01.02,03.01.03  |
 | Participating Actor(s)  | Content Cell  |
 | Goal  | Content Cell  |
 | Trigger  | Content Cell  |
