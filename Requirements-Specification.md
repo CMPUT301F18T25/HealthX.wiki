@@ -123,7 +123,7 @@
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | deleteRecordFromProblemList  |
-| User Stories  | Content Cell  |
+| User Stories  | 01.04.01  |
 | Participating Actor(s)  | Patient |
 | Goal  | Deletes a new record in the existing problem   |
 | Trigger  | Swipe right on record (to delete)  |
@@ -147,7 +147,7 @@
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | editRecordInProblemList  |
-| User Stories  | Content Cell  |
+| User Stories  | 08.01.01, 01.03.01  |
 | Participating Actor(s)  | Patient  |
 | Goal  | edit an existing record to an existing problem  |
 | Trigger  |  swipe left on record (to edit) |
