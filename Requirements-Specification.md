@@ -1,8 +1,14 @@
 # USE CASES
 
----------------------------------
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
 
 ### Use Case 1 <br/>
 Name: signUp <br/>
@@ -414,7 +420,6 @@ PostCondition: display a map with all the patient’s record’s locations<br/>
 2. System displays a map page with icons indicating the patient's record locations<br/>
 3. User clicks back button<br/>
 4. System returns home with that patient selected<br/>
-
 
 
 
