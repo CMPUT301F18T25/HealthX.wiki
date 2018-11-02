@@ -140,20 +140,14 @@ _Exceptions_: <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
+| Name  | editRecordInProblemList  |
 | User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Participating Actor(s)  | Patient  |
+| Goal  | edit an existing record to an existing problem  |
+| Trigger  |  swipe left on record (to edit) |
+| PreCondition  | There exists a record such that it can be edited and user swipes left  |
+| PostCondition  | Edited record is in the problem list |
 
-Name: editRecordInProblemList <br />
-Participating Actor:  patient <br />
-Goal: edit an existing record to a existing problem <br />
-Trigger: swipe left on record (to edit) <br />
-PreCondition: there exists a record such that it can be edited and user swipes left<br />
-PostCondition: edited record is in the problem list <br /> 
 ##### Basic Flow:<br/>
 1. User select the edit option for an existing record<br/>
 2. The application shows the user interface for EditRecord<br/>
@@ -161,33 +155,26 @@ PostCondition: edited record is in the problem list <br />
 4. User presses the save button<br/>
 5. The application updates the database<br/>
 The application shows the updated record<br/>
-	_Exceptions_:<br/>
-	3.1 TextTooLong<br/>
-		3.1.1 the application shows the toast message indicating the new title or comment is too long<br/>
-	3.2 PhotoSizeTooLarge<br/>
-		3.2.1 the application shows the toast message indicating the new photo is invalid<br/>
-	5. If user edits the record offline
-	5.1. The application synchronizes the change when connectivity regained
+_Exceptions_:<br/>
+3.1 TextTooLong<br/>
+ 3.1.1 the application shows the toast message indicating the new title or comment is too long<br/>
+3.2 PhotoSizeTooLarge<br/>
+ 3.2.1 the application shows the toast message indicating the new photo is invalid<br/>
+5. If the user edits the record offline
+ 5.1. The application synchronizes the change when connectivity regained
 
 ### Use Case 8
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | EditUserProfile |
+| User Stories  | 03.02.01  |
+| Participating Actor(s)  | Patient |
+| Goal  | update user contact information  |
+| Trigger  | User selects person icon to edit their profile  |
+| PreCondition  | user is logged in  |
+| PostCondition  | user data updated and saved  |
 
-Name: EditUserProfile <br />
-User stories: 03.02.01<br/>
-Participating Actor:  patient <br/>
-Goal: update user contact information <br/>
-Trigger: User selects person icon to edit their profile <br />
-PreCondition: user is logged in <br />
-PostCondition: user data updated and saved <br />
 ##### Basic Flow:
 1. User clicks the edit button in his profile<br/>
 2. The app goes to the sign up UI filled with current user info<br/>
