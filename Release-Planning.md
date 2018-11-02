@@ -46,6 +46,6 @@ Internal Deadlines: <br/>
 * slideShowPhotos<br/>
 * Video<br/>
 
-###WOW factor: <br/>
+**WOW factor**: <br/>
 Change theme <br/>
 Ability to choose Sounds for reminders<br/>
