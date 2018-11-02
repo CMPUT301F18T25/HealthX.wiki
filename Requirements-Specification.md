@@ -25,21 +25,14 @@ _Exceptions_: <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | login   |
+| User Stories  | 01.02.01  |
+| Participating Actor(s)  | Patient or Care Provider  |
+| Goal  | To log into the app with specified account  |
+| Trigger  | User selects login on the first page  |
+| PreCondition  | User inputs account information associated with an existing account |
+| PostCondition  | On success, the user is logged into the app with the account information they entered   |
 
-User stories: US 01.02.01<br/>
-Name: login <br/>
-Participating actor:  Patient or Care Provider <br/>
-Goal: To log into the app with specified account <br/>
-Trigger: User selects login on first page <br/>
-PreCondition: User inputs account information associated with an existing account <br/>
-PostCondition: On success, user is logged into the app with the account information they entered <br/>
 ##### Basic flow: <br/>
 1. System displays login page with text fields for login information <br/>
 2. User inputs login information into text fields and selects login <br/>
@@ -53,21 +46,14 @@ _Exceptions_: <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | addProblem |
+| User Stories  | 01.01.01, 01.01.02, 01.01.03, 08.01.01  |
+| Participating Actor(s)  | Patient |
+| Goal  | Create a new problem entry |
+| Trigger  | User selects add icon after inputting problem information  |
+| PreCondition  | User enters the title, date, and description of the problem and clicks create problem button |
+| PostCondition  | On success, go to problem page view with user’s added entry  |
 
-User stories: 01.01.01, 01.01.02, 01.01.03, 08.01.01<br/>
-Name: addProblem <br/>
-Participating actor: Patient <br/>
-Goal: Create a new problem entry <br/>
-Trigger: User selects add icon after inputting problem information <br/>
-PreCondition: User enters title, date, and description of the problem and clicks create problem button <br/>
-PostCondition: On success, go to problem page view with user’s added entry <br/>
 ##### Basic flow: <br/>
 1. System displays text fields for problem title, date, and description <br/>
 2. User inputs problem information into text fields and selects create problem <br/>
@@ -85,21 +71,14 @@ _Exceptions_: <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | addRecord  |
+| User Stories  | 01.05.01, 02.02.01, 02.03.01, 02.04.01, 02.05.01, 02.06.01, 02.08.01, 0.8.01.01  |
+| Participating Actor(s)  | Patient  |
+| Goal  | Create a new record for an existing problem  |
+| Trigger  | User selects add icon after inputting record information  |
+| PreCondition  | User enters selective information and clicks create record button  |
+| PostCondition  | On success, go to record page view with user’s added entry  |
 
-User stories:US 01.05.01, 02.02.01, 02.03.01, 02.04.01, 02.05.01, 02.06.01, 02.08.01, 0.8.01.01<br/>
-Name: addRecord <br/>
-Participating Actor: Patient<br/>
-Goal: Create a new record for an existing problem<br/>
-Trigger: User selects add icon after inputting record information <br/>
-PreCondition: User enters selective information and clicks create record button <br/>
-PostCondition: On success, go to record page view with user’s added entry <br/>
 ##### Basic flow: <br/>
 1. System displays text fields for record title, comment as well as input fields for photos, geolocation, and body location <br/>
 2. User inputs record information into text fields and adds photos, geolocation, and body location if wanted and selects create record <br/>
