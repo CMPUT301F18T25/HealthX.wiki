@@ -31,17 +31,17 @@ Internal Deadlines: <br/>
 * searchByBodyLocation<br/>
 * AddPhotoForRecord<br/>
 
-**By part 5, Deadline (Monday, 3 December 2018)<br/>
+**By part 5, Deadline (Monday, 3 December 2018)**<br/>
 Use cases to be implemented<br/>
 
 Internal Deadlines: <br/>
 
-**(Tuesday, 27 November 2018) <br/>
+**(Tuesday, 27 November 2018)** <br/>
 * careProviderAddComments<br/>
 * setNotificationFrequency<br/>
 * careProviderNavigateAPatientProblem<br/>
 
-**(Monday, 3 Dec 2018) <br/>
+**(Monday, 3 Dec 2018)** <br/>
 * ViewPatientMap<br/>
 * slideShowPhotos<br/>
 * Video<br/>
