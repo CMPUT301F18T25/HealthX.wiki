@@ -486,6 +486,11 @@ The application shows the updated record<br/>
 3. User clicks back button<br/>
 4. System returns home with that patient selected<br/>
 
+#### Exception: <br/>
+2.The patient has no record <br/>
+ 2.1 The system displays a no record message <br/>
+
+
 ### Use Case 23<br/>
 
 | Category  | Details |
@@ -569,7 +574,7 @@ The application shows the updated record<br/>
 3. The user uploads front and back body-location <br/>
 4. The system successfully update it. <br/>
 
-### Exception : <br/>
+#### Exception : <br/>
 1.There is no record <br/> 
  1.1. The user selects or creates a record<br/>
 3.Unable to upload a photo because of size <br/>
