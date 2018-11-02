@@ -1,5 +1,10 @@
 # USE CASES
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 ### Use Case 1 <br/>
 Name: signUp <br/>
 User stories: US 03.01.01, US 03.01.02, 03.01.03<br/>
@@ -410,7 +415,6 @@ PostCondition: display a map with all the patient’s record’s locations<br/>
 2. System displays a map page with icons indicating the patient's record locations<br/>
 3. User clicks back button<br/>
 4. System returns home with that patient selected<br/>
-
 
 
 
