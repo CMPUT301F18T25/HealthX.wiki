@@ -661,3 +661,134 @@ Trigger: The user selects a problem from the list <br/>
 PreCondition : There are problems with records for the user to select <br/>
 PostCondition : The user is able to successfully view the records <br/>
 
+### Use Case  <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
+Name: View Patient <br/>
+User stories: 06.01.01<br/>
+Participating Actor: Care Provider<br/>
+Goal: The care provider should be able to view the list of patients <br/>
+Trigger: The care provider wants to view patients<br/>
+PreCondition: The app opens up displaying the patient list <br/>
+PostCondition:The care provider successfully views the patient <br/>
+##### Basic Flow: <br/>
+1. The care provider logs in <br/>
+2. The system displays a list of patient assigned to the care provider <br/>
+3. The care provides views the patients <br/>
+
+### Exception : <br/>
+2. The care provider has no patients assigned <br/> 
+2.1 They system displays an empty list <br/>
+
+### Use Case  <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
+Name: View Photograph <br/>
+User stories: US 09.02.01 <br/>
+Participating Actor: Care Provider or patient<br/>
+Goal:To view any attached photographs for a record <br/>
+Trigger:The care provider selects the record of the patient <br/>
+PreCondition:There should be a record associated with the patient problem <br/>
+PostCondition: The care provider successfully views the photograph <br/>
+##### Basic Flow: <br/>
+1. The care provider selects the record of the patient <br/>
+2. The system displays record info <br/>
+3. Care provider navigates to the location of the photograph and views the photograph <br/>
+
+### Exception : <br/>
+1. There is no record assigned <br/> 
+1.1. The system displays a message that states there are no records <br/>
+2. The record info has no photo attached to it <br/>
+2.1 The system just displays the record info without a photo <br/>
+
+
+
+
+### Use Case  <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
+Name: Upload Photo<br/>
+User stories: US 11.01.01 <br/>
+Participating Actor: Patient <br/>
+Goal:To be able to upload front and back body-location photos to indicate location <br/>
+Trigger:The user creates or selects the record to which the photos should be added to <br/>
+PreCondition:There should be a record or the user should create a new record<br/>
+PostCondition: The user has been able to upload front and back body-location photos. <br/>
+##### Basic Flow: <br/>
+1. The user chooses a record. <br/>
+2. The system displays record info <br/>
+3. The user uploads front and back body-location <br/>
+4. The system successfully update it. <br/>
+
+### Exception : <br/>
+1.There is no record <br/> 
+1.1. The user selects or creates a record<br/>
+3.Unable to upload a photo because of size <br/>
+3.1 User chooses another photo to upload again <br/>
+
+
+
+
+### Use Case  <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
+Name: ViewBodyLocationPoint<br/>
+User stories: US 11.04.01 <br/>
+Participating Actor: Patient <br/>
+Goal:To show the patient the part of the body they want <br/>
+Trigger:The patient wants to view a specific location on their body <br/>
+PreCondition: There should be a clear indicator of a point <br/>
+PostCondition: The user successfully views the part of the body location <br/>
+##### Basic Flow: <br/>
+1. The users selects the record <br/>
+2. The system displays the body location with a point on the body<br/>
+
+
+### Exception : <br/>
+1. There is no record <br/> 
+ 1.1) The system displays a message that states "there is no record"<br/>
+
+
+
+
+
+
+
+
+
