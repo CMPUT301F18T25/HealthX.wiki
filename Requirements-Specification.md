@@ -62,7 +62,7 @@
 3. System returns user to problem page view and shows created problem in the list <br/>
 
 #### Exceptions : <br/>
-2. If User inputs title over 30 characters or task description over 300 characters </br>
+2. If User inputs title over 30 characters or task description over 300 characters <br/>
  2.1 System displays error and returns to step 1 <br/>
 3. If User leaves title blank <br/>
  3.1. System returns to step 1 <br/>
@@ -167,7 +167,7 @@ The application shows the updated record<br/>
  3.1.1 the application shows the toast message indicating the new title or comment is too long<br/>
 3.2 PhotoSizeTooLarge<br/>
  3.2.1 the application shows the toast message indicating the new photo is invalid<br/>
-5. If the user edits the record offline
+5. If the user edits the record offline<br/>
  5.1. The application synchronizes the change when connectivity regained
 
 ### Use Case 8
@@ -229,8 +229,7 @@ The application shows the updated record<br/>
 2. The user selects the location where the record would be located <br />
 3. The record is updated with the body location  <br />
 4. The system returns back to the previous page <br />
-#### Exceptions : <br/>
-2. The user wants to select either front or back <br/>
+
 
 ### Use Case 11 <br/>
 
