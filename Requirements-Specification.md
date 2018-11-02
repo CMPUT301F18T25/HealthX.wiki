@@ -11,6 +11,7 @@
 | Trigger  | Content Cell  |
 | PreCondition  | Content Cell  |
 | PostCondition  | Content Cell  |
+
 Name: signUp <br/>
 User stories: US 03.01.01, US 03.01.02, 03.01.03<br/>
 Participating actor: Patient or Care Provider <br/>
@@ -114,7 +115,7 @@ _Exceptions_: <br/>
 3. If User adds record while offline <br/>
 3.2 System synchronizes the change when connectivity regained <br/>
 
-### Use Case <br/>
+### Use Case 5 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -126,15 +127,6 @@ _Exceptions_: <br/>
 | PreCondition  | Content Cell  |
 | PostCondition  | Content Cell  |
 
-User story: 02.01.01 <br/>
-Name: ViewRecord <br/>
-Participating Actor: patient and care provider <br/>
-Goal: View records for a given problem <br/>
-Trigger: The user selects a problem from the list <br/>
-PreCondition : There are problems with records for the user to select <br/>
-PostCondition : The user is able to successfully view the records <br/>
-
-### Use Case 5 <br/>
 Name: AddPhotoForRecord <br/>
 User stories: 09.01.01, 09.01.02, 09.03.01<br/>
 Participating Actor: patient <br/>
@@ -157,6 +149,17 @@ _Exceptions_:<br/>
 4.2 system goes back to record page  <br /> 
 
 ### Use Case 6 <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: deleteRecordFromProblemList <br />
 Participating Actor: patient <br /> 
 Goal: Deletes a new record in the existing problem <br /> 
@@ -175,6 +178,17 @@ _Exceptions_: <br/>
 
 
 ### Use Case 7
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: editRecordInProblemList <br />
 Participating Actor:  patient <br />
 Goal: edit an existing record to a existing problem <br />
@@ -197,6 +211,17 @@ The application shows the updated record<br/>
 	5.1. The application synchronizes the change when connectivity regained
 
 ### Use Case 8
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: EditUserProfile <br />
 User stories: 03.02.01<br/>
 Participating Actor:  patient <br/>
@@ -217,6 +242,17 @@ PostCondition: user data updated and saved <br />
 			3.1.1 the app shows the toast message indicating which component is invalid<br/>
 
 ### Use Case 9
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: SlideShowRecordPhotos <br/>
 User stories: 02.10.01, 09.02.01<br/>
 Participating Actor: patient or care provider <br/>
@@ -233,6 +269,17 @@ _Exceptions_: <br/>
 ”There are no photos” <br/>
 
 ### Use Case 10
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: AddBodyLocationForRecord <br/>
 User stories: 11.01.01, 11.02.01, 11.03.01, 11.04.01 <br/>
 Participating Actor: patient<br/>
@@ -251,6 +298,17 @@ _Exceptions_:<br/>
 
 
 ### Use Case 11 <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: searchByKeyword <br/>
 User stories: 04.01.01<br/>
 Participating Actor: Patient <br/>
@@ -267,6 +325,17 @@ _Exceptions_: <br/>
 	3.1. User rerouted back to the search screen to search again <br/>
 
 ### Use Case 12 <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: searchByGeolocation <br/>
 User stories: 04.02.01<br/>
 Participating Actor: Patient <br />
@@ -282,9 +351,18 @@ _Exceptions_: <br/>
 	3. No record matches the keyword and/or no entry near the geolocation with those keywords found <br/>
 	3.1. User rerouted back to the search screen to search again <br/>
 
-
-
 ### Use Case 13 <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: searchByBodyLocation <br />
 User stories: 04.03.01<br/>
 Participating Actor: Patient <br />
@@ -301,6 +379,17 @@ _Exceptions_: <br/>
 	3.1. User rerouted back to the search screen to search again <br/>
 
 ### Use Case 14
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: AddGeoLocationForRecord <br />
 User stories: 10.01.01<br/>
 Participating Actor:  Patient <br />
@@ -319,6 +408,17 @@ _Exceptions_: <br/>
 2.1. The system responds with an error message and prompting the user to find another location for the record  <br/>
 
 ### Use Case 15 <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: careProviderNavigateAPatientProblemOrRecord<br />
 User stories: 07.01.02<br/>
 Participating Actor: Care Provider <br /> 
@@ -337,6 +437,17 @@ _Exceptions_:<br/>
 	2.1. The System displays a “no results found” message. <br/>
 
 ### Use Case 16 <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: careProviderAddPatients <br />
 User stories: 07.01.01<br/>
 Participating Actor: care provider <br />
@@ -358,6 +469,17 @@ _Exceptions_:<br/>
 	
 
 ### Use Case 17
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: careProviderAddComments <br/>
 User stories: 07.01.03<br/>
 Participating Actor: care provider <br/>
@@ -383,6 +505,17 @@ _Exceptions_:<br/>
 
 
 ### Use Case 18 <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: getContactInfoByUsername <br /> 
 User stories: 03.03.01<br/>
 Participating Actor: Patient or Care Provider<br/>
@@ -396,6 +529,17 @@ PostCondition: Contact information for that username is displayed <br/>
 3. The associated contact info of the care provider or the user is shown.  <br/>
 
 ### Use Case 19 <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: setNotificationFrequency <br/>
 User stories: 02.09.01<br/>
 Participating Actor: Patient<br/>
@@ -410,6 +554,17 @@ PostCondition: notification shows up every certain days <br/>
 4. The patient clicks on set frequency. <br/>
 
 ### Use Case 20 <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: deleteProblem <br/>
 User stories: 01.04.01, 08.01.01 <br/>
 Participating Actor: patient <br/>
@@ -429,6 +584,17 @@ _Exceptions_: <br/>
 3.2. System synchronizes the change when connectivity regained </br>
 
 ### Use Case 21 <br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: editProblem <br/>
 User stories: 01.03.01, 08.01.01<br/>
 Participating Actor: patient <br/>
@@ -451,6 +617,17 @@ _Exceptions_: <br/>
 4.1 System synchronizes the change when connectivity regained <br/>
 
 ### Use Case 22<br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
 Name: ViewPatientMap<br/>
 User stories: 10.02.01, 10.03.01<br/>
 Participating Actor: care provider<br/>
@@ -463,4 +640,24 @@ PostCondition: display a map with all the patient’s record’s locations<br/>
 2. System displays a map page with icons indicating the patient's record locations<br/>
 3. User clicks back button<br/>
 4. System returns home with that patient selected<br/>
+
+### Use Case 23<br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | Content Cell  |
+| User Stories  | Content Cell  |
+| Participating Actor(s)  | Content Cell  |
+| Goal  | Content Cell  |
+| Trigger  | Content Cell  |
+| PreCondition  | Content Cell  |
+| PostCondition  | Content Cell  |
+
+User story: 02.01.01 <br/>
+Name: ViewRecord <br/>
+Participating Actor: patient and care provider <br/>
+Goal: View records for a given problem <br/>
+Trigger: The user selects a problem from the list <br/>
+PreCondition : There are problems with records for the user to select <br/>
+PostCondition : The user is able to successfully view the records <br/>
 
