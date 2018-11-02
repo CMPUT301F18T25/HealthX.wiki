@@ -4,21 +4,14 @@
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  |  US 03.01.01, US 03.01.02,03.01.03  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | signUp  |
+| User Stories  | 03.01.01, 03.01.02, 03.01.03  |
+| Participating Actor(s)  | Patient or Care Provider  |
+| Goal  | Create an account for the user   |
+| Trigger  | User selects sign up on main page  |
+| PreCondition  | User inputs valid user id, email, phone_number, and type of user (Patient or Care Provider) and clicks create account button |
+| PostCondition  | On success, an account is created for user  |
 
-Name: signUp <br/>
-User stories: US 03.01.01, US 03.01.02, 03.01.03<br/>
-Participating actor: Patient or Care Provider <br/>
-Goal: Create an account for the user <br/>
-Trigger: User selects sign up on main page <br/>
-PreCondition: User inputs valid user id, email, phone_number, and type of user (Patient or Care Provider) and clicks create account button <br/>
-PostCondition: On success, account is created for user <br/>
 ##### Basic flow: <br/>
 1. System displays text fields for user id, email, and phone number input from the user as well as a button to indicate the type of user account they are creating <br/>
 2. User enters information and selects create account button <br/>
