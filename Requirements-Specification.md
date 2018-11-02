@@ -191,21 +191,14 @@ _Exceptions_:<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | SlideShowRecordPhotos |
+| User Stories  | 02.10.01, 09.02.01 |
+| Participating Actor(s)  | Patient or Care provider  |
+| Goal  | Open slideshow of photographs for the current record   |
+| Trigger  | User selects photo library to view slideshow  |
+| PreCondition  | user is viewing a specific record  |
+| PostCondition  |  slideshow of old photos is opened  |
 
-Name: SlideShowRecordPhotos <br/>
-User stories: 02.10.01, 09.02.01<br/>
-Participating Actor: patient or care provider <br/>
-Goal: open slideshow of photographs for the current record <br/>
-Trigger: User selects photo library to view slideshow <br/>
-PreCondition: user is viewing a specific record <br/>
-PostCondition: slideshow of old photos is opened <br/>
 ##### Basic Flow:<br/>
 1. System shows all photos related to the medical problem <br/>
 2. When user clicks on a “View Slideshow button” a slideshow of photos appears ordered by date when the photos were taken <br/>
@@ -218,28 +211,21 @@ _Exceptions_: <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | AddBodyLocationForRecord |
+| User Stories  | 11.01.01, 11.02.01, 11.03.01, 11.04.01 |
+| Participating Actor(s)  | Patient |
+| Goal  | Add a body location for a record  |
+| Trigger  | After taking a photo, the cut-out-doll view shows up  |
+| PreCondition  | click on the cut-out-doll image   |
+| PostCondition  | pin the photo on the body location |
 
-Name: AddBodyLocationForRecord <br/>
-User stories: 11.01.01, 11.02.01, 11.03.01, 11.04.01 <br/>
-Participating Actor: patient<br/>
-Goal: Add a body location for a record<br/>
-Trigger: After taking a photo, the cut-out-doll view shows up  <br/>
-PreCondition: click on the cut-out-doll image  <br/>
-PostCondition: pin the photo on the body location <br/>
 ##### Basic Flow: <br />
 1. The system displays the cut out doll view of the body  <br />
 2. The user selects the location where the record would be located <br />
 3. The record is updated with the body location  <br />
 4. The system returns back to the previous page <br />
 _Exceptions_:<br/>
-	2. User wants to select either front or back <br/>
+2. The user wants to select either front or back <br/>
 
 
 
@@ -247,48 +233,34 @@ _Exceptions_:<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | searchByKeyword  |
+| User Stories  | 04.01.01 |
+| Participating Actor(s)  | Patient   |
+| Goal  | User finds entries containing specified keywords |
+| Trigger  | User enters keywords into the search bar and selects search button or enter  |
+| PreCondition  | User knows what keywords they want to search for |
+| PostCondition  |  On success, list of problems and records containing user’s inputted keywords are displayed as entries in a list |
 
-Name: searchByKeyword <br/>
-User stories: 04.01.01<br/>
-Participating Actor: Patient <br/>
-Goal: User finds entries containing specified keywords <br/>
-Trigger: User enters keywords into the search bar and selects search button or enter <br/>
-PreCondition: User knows what keywords they want to search for <br/>
-PostCondition: On success, list of problems and records containing user’s inputted keywords are displayed as entries in a list <br/>
 ##### Basic Flow: <br/>
 1. System displays a text field for user to input keywords <br/>
 2. User enters keywords and clicks search icon or Enter <br/>
 3. Systems displays the results of the keyword search as a list <br/>
 _Exceptions_: <br/>
-	3. No record matches the keyword <br/>
-	3.1. User rerouted back to the search screen to search again <br/>
+3. No record matches the keyword <br/>
+3.1. User rerouted back to the search screen to search again <br/>
 
 ### Use Case 12 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | Content Cell  |
-| User Stories  | Content Cell  |
-| Participating Actor(s)  | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger  | Content Cell  |
-| PreCondition  | Content Cell  |
-| PostCondition  | Content Cell  |
+| Name  | searchByGeolocation   |
+| User Stories  | 04.02.01 |
+| Participating Actor(s)  | Patient |
+| Goal  |  User finds entries containing specified keywords and near the specified geolocation   |
+| Trigger  | User inputs geolocation and keywords into search bars and selects search  |
+| PreCondition  |User knows what keywords they want to search for and search is specified to Geolocation|
+| PostCondition  |On success, list of problems and records containing user’s inputted keywords and near the specified geolocation are displayed as entries in a list   |
 
-Name: searchByGeolocation <br/>
-User stories: 04.02.01<br/>
-Participating Actor: Patient <br />
-Goal: User finds entries containing specified keywords and near the specified geolocation <br/>
-Trigger: User inputs geolocation and keywords into search bars and selects search <br/>
-PreCondition: User knows what keywords they want to search for and search is specified to Geolocation <br/> 
-PostCondition: On success, list of problems and records containing user’s inputted keywords and near the specified geolocation are displayed as entries in a list <br/>
 ##### Basic Flow: <br/>
 1. System displays a text field for user to input keywords <br/>
 2. User specifies type of search as geolocation, enters keywords and clicks search icon or Enter <br/>
