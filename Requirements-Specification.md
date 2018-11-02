@@ -1,5 +1,5 @@
 # USE CASES
-
+<br/>
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | Content Cell  |
@@ -26,8 +26,7 @@ _Exceptions_: <br/>
 3. If User enters an existing user id, email, and/or phone number or the information is in an invalid format such as no @ symbol in email, user id is less than 8 characters <br/>
 3.1. System displays a specific error <br/>
 3.2. System returns to step 1 <br/>
-
-
+<br/>
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | Content Cell  |
@@ -37,6 +36,7 @@ _Exceptions_: <br/>
 | Trigger  | Content Cell  |
 | PreCondition  | Content Cell  |
 | PostCondition  | Content Cell  |
+
 ### Use Case 2 <br/>
 User stories: US 01.02.01<br/>
 Name: login <br/>
@@ -53,8 +53,7 @@ _Exceptions_: <br/>
 3. If system finds no existing account with inputted information <br/>
 3.1. System displays an error <br/>
 3.2. System returns to step 1 <br/>
-
-
+<br/>
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | Content Cell  |
@@ -440,5 +439,4 @@ PostCondition: display a map with all the patient’s record’s locations<br/>
 2. System displays a map page with icons indicating the patient's record locations<br/>
 3. User clicks back button<br/>
 4. System returns home with that patient selected<br/>
-
 
