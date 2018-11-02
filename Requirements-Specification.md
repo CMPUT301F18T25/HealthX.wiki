@@ -62,7 +62,7 @@
 3. System returns user to problem page view and shows created problem in the list <br/>
 
 #### Exceptions : <br/>
-2. If User inputs title over 30 characters or task description over 300 characters
+2. If User inputs title over 30 characters or task description over 300 characters </br>
  2.1 System displays error and returns to step 1 <br/>
 3. If User leaves title blank <br/>
  3.1. System returns to step 1 <br/>
@@ -190,9 +190,8 @@ The application shows the updated record<br/>
 5. The app updates the database <br/>
 6. The app shows the updated user profile<br/>
 #### Exceptions : <br/>
-3. TextInvalid<br/>
- 3.1 user id exists, Name/Email/PhoneNumber contains inappropriate characters<br/>
- 3.1.1 the app shows the toast message indicating which component is invalid<br/>
+3. user id exists, Name/Email/PhoneNumber contains inappropriate characters<br/>
+ 3.1. the app shows the toast message indicating which component is invalid<br/>
 
 ### Use Case 9
 
@@ -500,7 +499,15 @@ The application shows the updated record<br/>
 | PreCondition  | There are problems with records for the user to select  |
 | PostCondition  | The user is able to successfully view the records  |
 
-### Use Case  <br/>
+#### Basic Flow: <br/>
+1. User logged in and on problemList page that displays problems<br/>
+2. User selects a specific problem entry<br/>
+3. System displays all the records associated with that problem<br/>
+
+#### Exceptions : <br/>
+2. If User doesnt have a problem to select<br/>
+ 2.1 System displays a blank list<br/>
+### Use Case 24<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -521,7 +528,7 @@ The application shows the updated record<br/>
 2. The care provider has no patients assigned <br/> 
  2.1 They system displays an empty list <br/>
 
-### Use Case  <br/>
+### Use Case 25<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -545,7 +552,7 @@ The application shows the updated record<br/>
  2.1 The system just displays the record info without a photo <br/>
 
 
-### Use Case  <br/>
+### Use Case 26<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -569,7 +576,7 @@ The application shows the updated record<br/>
 3.Unable to upload a photo because of size <br/>
  3.1 User chooses another photo to upload again <br/>
 
-### Use Case  <br/>
+### Use Case 27<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -589,7 +596,6 @@ The application shows the updated record<br/>
 #### Exception : <br/>
 1. There is no record <br/> 
  1.1 The system displays a message that states "there is no record"<br/>
-
 
 
 
