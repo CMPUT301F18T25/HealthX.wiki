@@ -39,7 +39,7 @@
 2. User inputs login information into text fields and selects login <br/>
 3. System validates information and displays the main page of the user account <br/>
 
-####Exceptions : <br/>
+#### Exceptions : <br/>
 3. If system finds no existing account with inputted information <br/>
 3.1. System displays an error <br/>
 3.2. System returns to step 1 <br/>
@@ -61,7 +61,7 @@
 2. User inputs problem information into text fields and selects create problem <br/>
 3. System returns user to problem page view and shows created problem in the list <br/>
 
-####Exceptions : <br/>
+#### Exceptions : <br/>
 2. If User inputs title over 30 characters or task description over 300 characters
 2.1 System displays error and returns to step 1 <br/>
 3. If User leaves title blank <br/>
@@ -87,7 +87,7 @@
 2. User inputs record information into text fields and adds photos, geolocation, and body location if wanted and select create record <br/>
 3. System returns user to record page view and shows created record in the list with timestamp of when it was created <br/>
 
-####Exceptions : <br/>
+#### Exceptions : <br/>
 3. If User adds record while offline <br/>
 3.2 System synchronizes the change when connectivity regained <br/>
 
@@ -109,7 +109,7 @@
 3. User open the camera and take a photo<br/>
 4. System save the photo to the current record<br/>
 
-####Exceptions : <br/>
+#### Exceptions : <br/>
 2. Permission denied <br/>
 2.1 goes to 2<br/>
 3. Photo size too large <br/>
@@ -137,7 +137,7 @@
 4. The application updates the database<br/>
 5. The application shows the updated list of records<br/>
 
-####Exceptions : <br/>
+#### Exceptions : <br/>
 4. If the user deletes the record offline <br/>
 4.1. The application synchronizes the change when connectivity regained
 
@@ -162,7 +162,7 @@
 5. The application updates the database<br/>
 The application shows the updated record<br/>
 
-####Exceptions : <br/>
+#### Exceptions : <br/>
 3.1 TextTooLong<br/>
  3.1.1 the application shows the toast message indicating the new title or comment is too long<br/>
 3.2 PhotoSizeTooLarge<br/>
@@ -189,7 +189,7 @@ The application shows the updated record<br/>
 4. User clicks the save button<br/>
 5. The app updates the database <br/>
 6. The app shows the updated user profile<br/>
-####Exceptions : <br/>
+#### Exceptions : <br/>
 3. TextInvalid<br/>
  3.1 user id exists, Name/Email/PhoneNumber contains inappropriate characters<br/>
  3.1.1 the app shows the toast message indicating which component is invalid<br/>
@@ -209,7 +209,7 @@ The application shows the updated record<br/>
 ##### Basic Flow:<br/>
 1. System shows all photos related to the medical problem <br/>
 2. When user clicks on a “View Slideshow button” a slideshow of photos appears ordered by date when the photos were taken <br/>
-_Exceptions_: <br/>
+#### Exceptions : <br/>
 2. The photo library is empty <br/>
 2.1. Slideshow button when clicked will produce an error message: <br/>
 ”There are no photos” <br/>
@@ -231,10 +231,8 @@ _Exceptions_: <br/>
 2. The user selects the location where the record would be located <br />
 3. The record is updated with the body location  <br />
 4. The system returns back to the previous page <br />
-_Exceptions_:<br/>
+#### Exceptions : <br/>
 2. The user wants to select either front or back <br/>
-
-
 
 ### Use Case 11 <br/>
 
@@ -252,7 +250,7 @@ _Exceptions_:<br/>
 1. System displays a text field for user to input keywords <br/>
 2. User enters keywords and clicks search icon or Enter <br/>
 3. Systems displays the results of the keyword search as a list <br/>
-_Exceptions_: <br/>
+#### Exceptions : <br/>
 3. No record matches the keyword <br/>
 3.1. User rerouted back to the search screen to search again <br/>
 
@@ -269,12 +267,12 @@ _Exceptions_: <br/>
 | PostCondition  |On success, list of problems and records containing user’s inputted keywords and near the specified geolocation are displayed as entries in a list   |
 
 ##### Basic Flow: <br/>
-1. System displays a text field for user to input keywords <br/>
-2. User specifies type of search as geolocation, enters keywords and clicks search icon or Enter <br/>
+1. The system displays a text field for the user to input keywords <br/>
+2. The user specifies type of search as geolocation, enters keywords and clicks search icon or Enter <br/>
 3. Systems displays the results of the keyword search as a list with entries near the specified geolocation<br/>
-_Exceptions_: <br/>
-	3. No record matches the keyword and/or no entry near the geolocation with those keywords found <br/>
-	3.1. User rerouted back to the search screen to search again <br/>
+#### Exceptions : <br/>
+3. No record matches the keyword and/or no entry near the geolocation with those keywords found <br/>
+3.1. User rerouted back to the search screen to search again <br/>
 
 ### Use Case 13 <br/>
 
@@ -292,9 +290,9 @@ _Exceptions_: <br/>
 1. System displays a text field for user to input keywords <br/>
 2. User specifies type of search as body part location, enters keywords and clicks search icon or Enter <br/>
 3. Systems displays the results of the keyword search as a list with entries near the specified body part location<br/>
-_Exceptions_: <br/>
-	3. No record matches the keyword and/or no entry near the body location with those keywords found <br/>
-	3.1. User rerouted back to the search screen to search again <br/>
+#### Exceptions : <br/>
+3. No record matches the keyword and/or no entry near the body location with those keywords found <br/>
+3.1. User rerouted back to the search screen to search again <br/>
 
 ### Use Case 14
 
@@ -313,7 +311,7 @@ _Exceptions_: <br/>
 2.The user selects the location on the map or enters coordinates <br />
 3.The record is updated with the location  <br/>
 4. The system returns back to the previous page <br />
-_Exceptions_: <br/>
+#### Exceptions : <br/>
 2. The user wants to select a location that doesn’t exist<br/>
 2.1. The system responds with an error message and prompting the user to find another location for the record  <br/>
 
@@ -334,10 +332,10 @@ _Exceptions_: <br/>
 2. The user either searches the patient by name  or selects from the list<br/>
 3. The system displays all the problems history of the selected patient<br/>
 4. Care provider selects a problem <br/>
-5. System displays the details of the patient’s problem <br/>
-_Exceptions_:<br/>
-	2. The User searches a name that is not registered in the database. <br/>
-	2.1. The System displays a “no results found” message. <br/>
+5. The system displays the details of the patient’s problem <br/>
+#### Exceptions : <br/>
+2. The User searches a name that is not registered in the database. <br/>
+2.1. The System displays a “no results found” message. <br/>
 
 ### Use Case 16 <br/>
 
@@ -357,10 +355,10 @@ _Exceptions_:<br/>
 3. The User fill the mandatory text fields with patient information and clicks the save icon.<br />
 4. The system registers the patient to the database and add the patient to the care provider's list of patients.<br />
 5. The system returns back to the previous page <br />
-_Exceptions_:<br/>
-	3. The User doesn’t enter the mandatory information or the patient is already registered. <br/>
-	3.1 The system displays a message to enter the information and highlights the text field. <br/>
-	3.2 The system displays a message stating the patients is already registered. <br/>
+#### Exceptions : <br/>
+3. The User doesn’t enter the mandatory information or the patient is already registered. <br/>
+3.1 The system displays a message to enter the information and highlights the text field. <br/>
+3.2 The system displays a message stating the patients is already registered. <br/>
 	
 
 ### Use Case 17
@@ -384,12 +382,11 @@ _Exceptions_:<br/>
 7. The system displays a new page with text fields for the user to enter the comment.<br/>
 8. The user enters a new comment and clicks the save icon. <br/>
 9. The system updates the database with the new record and timestamp and returns to the previous page. <br/>
-_Exceptions_:<br/>
-	2. The User searches a name that is not registered in the database. <br/>
-	2.1. The System displays a “no results found” message. <br/>
-	7. The user submits an empty Title field.<br/>
-	7.1 The system displays a message to enter the information and highlights the required text field.<br/>
-
+#### Exceptions : <br/>
+2. The User searches a name that is not registered in the database. <br/>
+2.1. The System displays a “no results found” message. <br/>
+7. The user submits an empty Title field.<br/>
+7.1 The system displays a message to enter the information and highlights the required text field.<br/>
 
 ### Use Case 18 <br/>
 
@@ -406,7 +403,7 @@ _Exceptions_:<br/>
 
 #### Basic Flow: <br/>
 1. When the app starts, the system displays all the problems or patients listed. <br/>
-2. The user click on the problem or the patients from the list.  <br/>
+2. The user clicks on the problem or the patients from the list.  <br/>
 3. The associated contact info of the care provider or the user is shown.  <br/>
 
 ### Use Case 19 <br/>
@@ -446,9 +443,10 @@ _Exceptions_:<br/>
 4. The user is asked to confirm that they want to delete. <br/>
 5. The problem is then deleted. <br/>
 6. The patient is returned to the main menu displaying their other problems. <br/>
-_Exceptions_: <br/>
+
+#### Exceptions : <br/>
 3. If User deletes problem while offline <br/>
-3.2. System synchronizes the change when connectivity regained </br>
+3.2. The system synchronizes the change when connectivity regained </br>
 
 ### Use Case 21 <br/>
 
@@ -468,7 +466,8 @@ _Exceptions_: <br/>
 3. User edits the fields they want to update<br/>
 4. User clicks save button<br/>
 5. System updates the record <br/>
-_Exceptions_: <br/>
+
+#### Exceptions : <br/>
 4. If User edits a problem while offline <br/>
 4.1 System synchronizes the change when connectivity regained <br/>
 
@@ -519,7 +518,7 @@ _Exceptions_: <br/>
 2. The system displays a list of patient assigned to the care provider <br/>
 3. The care provides views the patients <br/>
 
-### Exception : <br/>
+#### Exceptions : <br/>
 2. The care provider has no patients assigned <br/> 
 2.1 They system displays an empty list <br/>
 
@@ -540,7 +539,7 @@ _Exceptions_: <br/>
 2. The system displays record info <br/>
 3. Care provider navigates to the location of the photograph and views the photograph <br/>
 
-### Exception : <br/>
+#### Exceptions : <br/>
 1. There is no record assigned <br/> 
 1.1. The system displays a message that states there are no records <br/>
 2. The record info has no photo attached to it <br/>
