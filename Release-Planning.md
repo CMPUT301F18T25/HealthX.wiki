@@ -18,25 +18,35 @@ addPatient<br/>
 	
 By part 4, Deadline (Tuesday, 20 November 2018)<br/>
 Use cases to be implemented<br/>
-AddBodyLocationForRecord<br/>
-searchByKeyword<br/>
-searchByGeolocation<br/>
-searchByBodyLocation<br/>
+
+Internal Deadlines: <br/>
+
+(Tuesday, 13 November 2018) <br/>
 AddGeoLocationForRecord<br/>
-AddPhotoForRecord<br/>
+AddBodyLocationForRecord<br/>
 EditUserProfile<br/>
 GetContactInfoFromUsername<br/>
 
+(Tuesday, 20 November 2018)<br/>
+searchByKeyword<br/>
+searchByGeolocation<br/>
+searchByBodyLocation<br/>
+AddPhotoForRecord<br/>
+
 By part 5, Deadline (Monday, 3 December 2018)<br/>
 Use cases to be implemented<br/>
-ViewPatientMap<br/>
-slideShowPhotos<br/>
+
+Internal Deadlines: <br/>
+
+(Tuesday, 27 November 2018) <br/>
 careProviderAddComments<br/>
 setNotificationFrequency<br/>
 careProviderNavigateAPatientProblem<br/>
+
+(Monday, 3 Dec 2018) <br/>
+ViewPatientMap<br/>
+slideShowPhotos<br/>
 Video<br/>
-
-
 
 WOW factor<br/>
 Change theme <br/>
