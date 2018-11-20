@@ -1,13 +1,13 @@
 **By Part 3, Deadline (Friday, 2 November 2018)**<br/>
-UML Class diagram <br/>
-Unit testing the classes<br/>
-User Interface<br/>
-Additionally implement Offline behaviour associated with <br/>
-Use cases to be implemented<br/>
-Sign up<br/>
-Login<br/>
-EditProblem<br/>
-editRecordFromProblemList<br/>
+* UML Class diagram <br/>
+* Unit testing the classes<br/>
+* User Interface<br/>
+* Additionally implement Offline behaviour associated with <br/>
+* Use cases to be implemented<br/>
+* Sign up<br/>
+* Login<br/>
+* EditProblem<br/>
+* editRecordFromProblemList<br/>
 
 addPatient<br/>
 	
@@ -21,6 +21,7 @@ Internal Deadlines: <br/>
 * GetContactInfoFromUsername<br/>
 * AddProblem<br/>
 * DeleteProblem<br/>
+
 **(Tuesday, 20 November 2018)**<br/>
 * AddPhotoForRecord<br/>
 AddRecord<br/>
