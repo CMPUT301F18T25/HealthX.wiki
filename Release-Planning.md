@@ -8,8 +8,7 @@
 * Login<br/>
 * EditProblem<br/>
 * editRecordFromProblemList<br/>
-
-addPatient<br/>
+* addPatient<br/>
 	
 **By part 4, Main Deadline (Tuesday, 20 November 2018)**<br/>
 Use cases to be implemented<br/>
@@ -24,7 +23,7 @@ Internal Deadlines: <br/>
 
 **(Tuesday, 20 November 2018)**<br/>
 * AddPhotoForRecord<br/>
-AddRecord<br/>
+* AddRecord<br/>
 
 **By part 5, Deadline (Monday, 3 December 2018)**<br/>
 Use cases to be implemented<br/>
