@@ -20,15 +20,10 @@ Use cases to be implemented<br/>
 Internal Deadlines: <br/>
 
 **(Tuesday, 13 November 2018)** <br/>
-* AddGeoLocationForRecord<br/>
-* AddBodyLocationForRecord<br/>
 * EditUserProfile<br/>
 * GetContactInfoFromUsername<br/>
 
 **(Tuesday, 20 November 2018)**<br/>
-* searchByKeyword<br/>
-* searchByGeolocation<br/>
-* searchByBodyLocation<br/>
 * AddPhotoForRecord<br/>
 
 **By part 5, Deadline (Monday, 3 December 2018)**<br/>
@@ -37,14 +32,19 @@ Use cases to be implemented<br/>
 Internal Deadlines: <br/>
 
 **(Tuesday, 27 November 2018)** <br/>
+* AddGeoLocationForRecord<br/>
 * careProviderAddComments<br/>
 * setNotificationFrequency<br/>
 * careProviderNavigateAPatientProblem<br/>
+* AddBodyLocationForRecord<br/>
 
 **(Monday, 3 Dec 2018)** <br/>
 * ViewPatientMap<br/>
 * slideShowPhotos<br/>
 * Video<br/>
+* searchByKeyword<br/>
+* searchByGeolocation<br/>
+* searchByBodyLocation<br/>
 
 **WOW factor**: <br/>
 Change theme <br/>
