@@ -6,12 +6,9 @@ Additionally implement Offline behaviour associated with <br/>
 Use cases to be implemented<br/>
 Sign up<br/>
 Login<br/>
-AddProblem<br/>
 EditProblem<br/>
-DeleteProblem<br/>
-AddRecord<br/>
 editRecordFromProblemList<br/>
-deleteRecordFromProblemList<br/>
+
 addPatient<br/>
 	
 **By part 4, Main Deadline (Tuesday, 20 November 2018)**<br/>
@@ -22,9 +19,11 @@ Internal Deadlines: <br/>
 **(Tuesday, 13 November 2018)** <br/>
 * EditUserProfile<br/>
 * GetContactInfoFromUsername<br/>
-
+* AddProblem<br/>
+* DeleteProblem<br/>
 **(Tuesday, 20 November 2018)**<br/>
 * AddPhotoForRecord<br/>
+AddRecord<br/>
 
 **By part 5, Deadline (Monday, 3 December 2018)**<br/>
 Use cases to be implemented<br/>
@@ -32,6 +31,7 @@ Use cases to be implemented<br/>
 Internal Deadlines: <br/>
 
 **(Tuesday, 27 November 2018)** <br/>
+* deleteRecordFromProblemList<br/>
 * AddGeoLocationForRecord<br/>
 * careProviderAddComments<br/>
 * setNotificationFrequency<br/>
