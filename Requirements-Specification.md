@@ -275,7 +275,7 @@ The application shows the updated record<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
-| Name  | earchByBodyLocation  |
+| Name  | SearchByBodyLocation  |
 | User Stories  | 04.03.01  |
 | Participating Actor(s)  | Patient  |
 | Goal  | User finds entries containing specified keywords and near the specified body part location |
