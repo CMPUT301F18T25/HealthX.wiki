@@ -37,6 +37,11 @@ Internal Deadlines: <br/>
 * setNotificationFrequency<br/>
 * careProviderNavigateAPatientProblem<br/>
 * AddBodyLocationForRecord<br/>
+* GenerateShortCode<br/>
+* ChooseBodyLocation<br/>
+* AddBodyLocationPhoto<br/>
+* RemoveBodyLocationPhoto<br/>
+* LabelBodyLocationPhoto<br/>
 
 **(Monday, 3 Dec 2018)** <br/>
 * ViewPatientMap<br/>
