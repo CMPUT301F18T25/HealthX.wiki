@@ -27,7 +27,7 @@
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | login   |
-| User Stories  | 01.02.01  |
+| User Stories  | 01.02.01, 03.04.01, 03.05.01  |
 | Participating Actor(s)  | Patient or Care Provider  |
 | Goal  | To log into the app with specified account  |
 | Trigger  | User selects login on the first page  |
@@ -36,15 +36,35 @@
 
 #### Basic flow: <br/>
 1. System displays login page with text fields for login information <br/>
+ 1.1 User may choose to login with either code or credentials
 2. User inputs login information into text fields and selects login <br/>
 3. System validates information and displays the main page of the user account <br/>
 
 #### Exceptions : <br/>
+
 3. If system finds no existing account with inputted information <br/>
  3.1. System displays an error <br/>
  3.2. System returns to step 1 <br/>
 
-### Use Case 3 <br/>
+### Use Case 3
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | GenerateShortCode |
+| User Stories  | 03.07.01, 03.04.01, 03.06.01  |
+| Participating Actor(s)  | Patient |
+| Goal  | get a short code to use for login or share  |
+| Trigger  | User selects option to generate code in their profile  |
+| PreCondition  | user is already signed up and logged in  |
+| PostCondition  | user receives a short login code |
+
+#### Basic Flow:
+1. User selects generate code option their profile sidebar<br/>
+2. The system generates a new unique code and associates it with the user account<br/>
+3. User receives their new code<br/>
+ 3.1 User may choose to share their code with a care provider
+
+### Use Case 4 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -70,7 +90,7 @@
  3.2 System synchronizes the change when connectivity regained <br/>
 
 
-### Use Case 4 <br/>
+### Use Case 5 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -91,7 +111,7 @@
 3. If User adds record while offline <br/>
  3.2 System synchronizes the change when connectivity regained <br/>
 
-### Use Case 5 <br/>
+### Use Case 6 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -118,7 +138,7 @@
  4.1 system displays error <br/>
  4.2 system goes back to record page  <br /> 
 
-### Use Case 6 <br/>
+### Use Case 7 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -142,7 +162,7 @@
  4.1. The application synchronizes the change when connectivity regained
 
 
-### Use Case 7
+### Use Case 8
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -170,7 +190,7 @@ The application shows the updated record<br/>
 5. If the user edits the record offline<br/>
  5.1. The application synchronizes the change when connectivity regained
 
-### Use Case 8
+### Use Case 9
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -193,7 +213,7 @@ The application shows the updated record<br/>
 3. user id exists, Name/Email/PhoneNumber contains inappropriate characters<br/>
  3.1. the app shows the toast message indicating which component is invalid<br/>
 
-### Use Case 9
+### Use Case 10
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -212,7 +232,7 @@ The application shows the updated record<br/>
 2. The photo library is empty <br/>
  2.1. Slideshow button when clicked will produce an error message: ”There are no photos” <br/>
 
-### Use Case 10
+### Use Case 11
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -231,12 +251,12 @@ The application shows the updated record<br/>
 4. The system returns back to the previous page <br />
 
 
-### Use Case 11 <br/>
+### Use Case 12 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | searchByKeyword  |
-| User Stories  | 04.01.01 |
+| User Stories  | US 04.01.01, US 12.01.01 |
 | Participating Actor(s)  | Patient   |
 | Goal  | User finds entries containing specified keywords |
 | Trigger  | User enters keywords into the search bar and selects search button or enter  |
@@ -251,12 +271,12 @@ The application shows the updated record<br/>
 3. No record matches the keyword <br/>
  3.1. User rerouted back to the search screen to search again <br/>
 
-### Use Case 12 <br/>
+### Use Case 13 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | searchByGeolocation   |
-| User Stories  | 04.02.01 |
+| User Stories  | US 04.02.01, US 12.01.01 |
 | Participating Actor(s)  | Patient |
 | Goal  |  User finds entries containing specified keywords and near the specified geolocation   |
 | Trigger  | User inputs geolocation and keywords into search bars and selects search  |
@@ -271,12 +291,12 @@ The application shows the updated record<br/>
 3. No record matches the keyword and/or no entry near the geolocation with those keywords found <br/>
  3.1. User rerouted back to the search screen to search again <br/>
 
-### Use Case 13 <br/>
+### Use Case 14 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | SearchByBodyLocation  |
-| User Stories  | 04.03.01  |
+| User Stories  | US 04.03.01, US 12.01.01  |
 | Participating Actor(s)  | Patient  |
 | Goal  | User finds entries containing specified keywords and near the specified body part location |
 | Trigger  | User inputs body part location and keywords into search bars and selects search  |
@@ -291,7 +311,7 @@ The application shows the updated record<br/>
 3. No record matches the keyword and/or no entry near the body location with those keywords found <br/>
  3.1. User rerouted back to the search screen to search again <br/>
 
-### Use Case 14
+### Use Case 15
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -312,7 +332,7 @@ The application shows the updated record<br/>
 2. The user wants to select a location that doesn’t exist<br/>
  2.1. The system responds with an error message and prompting the user to find another location for the record <br/>
 
-### Use Case 15 <br/>
+### Use Case 16 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -334,12 +354,12 @@ The application shows the updated record<br/>
 2. The User searches a name that is not registered in the database. <br/>
  2.1. The System displays a “no results found” message. <br/>
 
-### Use Case 16 <br/>
+### Use Case 17 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
 | Name  | careProviderAddPatients  |
-| User Stories  | 07.01.01  |
+| User Stories  | 07.01.01, 03.06.01  |
 | Participating Actor(s)  | care provider  |
 | Goal  | Add Patients to a care provider  |
 | Trigger  | care provider logged in and selects plus icon to add patient  |
@@ -349,16 +369,17 @@ The application shows the updated record<br/>
 #### Basic Flow: <br/>
 1. The user clicks on the add button <br/>
 2. The System opens new page and displays text fields for the user to fill <br/>
-3. The User fill the mandatory text fields with patient information and clicks the save icon.<br />
+3. The User fill the mandatory text fields with patient information / code and clicks the save icon.<br />
 4. The system registers the patient to the database and add the patient to the care provider's list of patients.<br />
 5. The system returns back to the previous page <br />
 #### Exceptions : <br/>
-3. The User doesn’t enter the mandatory information or the patient is already registered. <br/>
+3. The User doesn’t enter the mandatory information, the patient is already registered, or not found. <br/>
  3.1 The system displays a message to enter the information and highlights the text field. <br/>
  3.2 The system displays a message stating the patients is already registered. <br/>
+ 3.3 The system displays a message stating the patients is not found.<br/>
 	
 
-### Use Case 17
+### Use Case 18
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -385,7 +406,7 @@ The application shows the updated record<br/>
 7. The user submits an empty Title field.<br/>
  7.1 The system displays a message to enter the information and highlights the required text field.<br/>
 
-### Use Case 18 <br/>
+### Use Case 19 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -403,7 +424,7 @@ The application shows the updated record<br/>
 2. The user clicks on the problem or the patients from the list.  <br/>
 3. The associated contact info of the care provider or the user is shown.  <br/>
 
-### Use Case 19 <br/>
+### Use Case 20 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -421,7 +442,7 @@ The application shows the updated record<br/>
 3. The patient chooses frequency of notifications. <br/>
 4. The patient clicks on set frequency. <br/>
 
-### Use Case 20 <br/>
+### Use Case 21 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -445,7 +466,7 @@ The application shows the updated record<br/>
 3. If User deletes problem while offline <br/>
  3.2. The system synchronizes the change when connectivity regained </br>
 
-### Use Case 21 <br/>
+### Use Case 22 <br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -468,7 +489,7 @@ The application shows the updated record<br/>
 4. If User edits a problem while offline <br/>
  4.1 System synchronizes the change when connectivity regained <br/>
 
-### Use Case 22<br/>
+### Use Case 23<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -491,7 +512,7 @@ The application shows the updated record<br/>
  2.1 The system displays a no record message <br/>
 
 
-### Use Case 23<br/>
+### Use Case 24<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -511,7 +532,8 @@ The application shows the updated record<br/>
 #### Exceptions : <br/>
 2. If User doesnt have a problem to select<br/>
  2.1 System displays a blank list<br/>
-### Use Case 24<br/>
+
+### Use Case 25<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -532,7 +554,7 @@ The application shows the updated record<br/>
 2. The care provider has no patients assigned <br/> 
  2.1 They system displays an empty list <br/>
 
-### Use Case 25<br/>
+### Use Case 26<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -556,7 +578,7 @@ The application shows the updated record<br/>
  2.1 The system just displays the record info without a photo <br/>
 
 
-### Use Case 26<br/>
+### Use Case 27<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -580,7 +602,7 @@ The application shows the updated record<br/>
 3.Unable to upload a photo because of size <br/>
  3.1 User chooses another photo to upload again <br/>
 
-### Use Case 27<br/>
+### Use Case 28<br/>
 
 | Category  | Details |
 | ------------- | ------------- |
@@ -602,9 +624,96 @@ The application shows the updated record<br/>
  1.1 The system displays a message that states "there is no record"<br/>
 
 
+### Use Case 29<br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | ChooseBodyLocation  |
+| User Stories  | US 11.05.01 |
+| Participating Actor(s)  | Patient  |
+| Goal  | To show the patient a set of options for the body location to associate with their record/photo  |
+| Trigger  | The patient wants to associate a body location with their entry   |
+| PreCondition  |The user has a photo or record they wish to associate |
+| PostCondition  | The user successfully assigns the body location to their entry|
+
+#### Basic Flow: <br/>
+1. The users creates a record <br/>
+2. The user uploads a photo<br/>
+3. The system displays options for body location to associate with the record<br/>
+4. The user chooses a body location<br/>
+5. The system associates the location with the photo/record<br/>
 
 
+### Use Case 30<br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | AddBodyLocationPhoto  |
+| User Stories  | US 11.06.01, US 11.09.01 |
+| Participating Actor(s)  | Patient  |
+| Goal  | To be able to add body location photos to entries  |
+| Trigger  | The patient wants to upload body location photos   |
+| PreCondition  |The patient has a record to add photos to, and the system has access to the user's camera/gallery |
+| PostCondition  | The user successfully adds photos to the record |
+
+#### Basic Flow: <br/>
+1. The users selects the record <br/>
+2. The system displays the record details<br/>
+3. The patient selects an option to add body location photos<br/>
+4. The system prompts the user to take or select a photo<br/>
+5. The user chooses the photos to upload<br/>
+6. The system saves the photos into the record locally (and remotely)<br/>
+
+#### Exception : <br/>
+1. There is no record <br/> 
+ 1.1 The system displays a message that states "there is no record"<br/>
+5.Unable to upload a photo because of size <br/>
+ 5.1 User chooses another photo to upload again <br/>
 
 
+### Use Case 31<br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | RemoveBodyLocationPhoto  |
+| User Stories  | US 11.07.01, US 11.09.01 |
+| Participating Actor(s)  | Patient  |
+| Goal  | To be able to remove body location photos from entries  |
+| Trigger  | The patient wants to delete body location photos   |
+| PreCondition  |The patient has a record with photos to delete |
+| PostCondition  | The user successfully deletes the photos from the record |
+
+#### Basic Flow: <br/>
+1. The users selects the record <br/>
+2. The system displays the record details<br/>
+3. The patient selects body location photo(s)<br/>
+4. The system displays the option to delete photos<br/>
+5. The user chooses to delete<br/>
+6. The system removes the photos from the record<br/>
+
+### Use Case 32<br/>
+
+| Category  | Details |
+| ------------- | ------------- |
+| Name  | LabelBodyLocationPhoto  |
+| User Stories  | US 11.08.01 |
+| Participating Actor(s)  | Patient  |
+| Goal  | To be able to add a label to body location photos  |
+| Trigger  | The patient wants to label their body location photos   |
+| PreCondition  |The patient has a record with body location photos|
+| PostCondition  | The user successfully labels the photo |
+
+#### Basic Flow: <br/>
+1. The users selects the record <br/>
+2. The system displays the record details<br/>
+3. The patient selects body location photo(s)<br/>
+4. The system prompts displays the option to label photos<br/>
+5. The user chooses to label<br/>
+6. The system displays a text field for the user to create their label<br/>
+7. The user enters the label they want<br/>
+8. The system associates the label with the photo
 
 
+#### Exception : <br/>
+7. The user enters an empty label<br/>
+ 7.1 The system shows an error message and prompts the user to try again<br/>
