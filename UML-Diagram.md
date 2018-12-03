@@ -1,3 +1,3 @@
-![UML Diagram](https://github.com/CMPUT301F18T25/HealthX/blob/master/Part4UMLNew.png)
+![UML Diagram](https://github.com/CMPUT301F18T25/HealthX/blob/master/UMLp5-.png)
 
 UML created using [Creatly](https://creately.com) 
