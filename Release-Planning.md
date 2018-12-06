@@ -52,5 +52,4 @@ Internal Deadlines: <br/>
 * searchByBodyLocation<br/>
 
 **WOW factor**: <br/>
-Change theme <br/>
-Ability to choose Sounds for reminders<br/>
+Cross-device functionality of Select Body Location.<br/>
