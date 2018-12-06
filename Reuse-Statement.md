@@ -9,3 +9,4 @@ Below are all instances of libraries/code we reused with appropriate links.
 * GeoLocation - https://www.youtube.com/watch?v=XQJiiuk8Feo
 * SlideShow Custom Adapter - https://www.youtube.com/watch?v=G7ZOU8yKmdI
 * Drawing over photos (Canvas) - https://stackoverflow.com/questions/16650419/draw-in-canvas-by-finger-android
+* Saving photos to device lab - https://github.com/vingk/cameratest2
